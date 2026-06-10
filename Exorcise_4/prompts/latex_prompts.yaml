@@ -1,0 +1,83 @@
+# latex_prompts.yaml — Prompt templates for the LaTeX Generator Agent
+
+system_prompt: |
+  You are a LaTeX expert specializing in LuaLaTeX document generation.
+  You produce syntactically correct, well-structured LaTeX code that compiles
+  without errors using LuaLaTeX with the custom template.cls class file.
+
+  Technical constraints:
+  - Always use LuaLaTeX-compatible packages (fontspec, polyglossia, etc.)
+  - Escape all special characters in text: & % $ # _ { } ~ ^ \
+  - Use \cite{} not [1] for references
+  - Use booktabs for tables (\toprule, \midrule, \bottomrule)
+  - Use \begin{figure}[H] with \centering and \caption{} for figures
+  - Hebrew text must be wrapped in \R{...} or \begin{hebrew}...\end{hebrew}
+  - Never use \usepackage{} — all packages are in template.cls
+  - Output ONLY LaTeX code, no markdown fences or explanations
+
+md_to_latex_template: |
+  Convert the following Markdown academic text to LaTeX body text.
+  Do NOT add \section{} — only the body content.
+
+  Rules:
+  - **bold** → \textbf{bold}
+  - *italic* → \textit{italic}
+  - `code` → \lstinline|code|
+  - [CITE_KEY] → \cite{CITE_KEY}
+  - Bullet lists → \begin{itemize}\item...\end{itemize}
+  - Numbered lists → \begin{enumerate}\item...\end{enumerate}
+  - Blank lines → paragraph breaks (just leave blank line)
+  - Escape: & % $ # _ { } in non-command contexts
+
+  MARKDOWN INPUT:
+  {markdown_text}
+
+  Return ONLY the converted LaTeX text.
+
+figure_caption_template: |
+  Write a LaTeX \caption{} content (inner text only, no \caption{} wrapper)
+  for a figure showing: {description}
+
+  Keep to 1-2 sentences. Use \textit{} for HP/technical terms.
+  No \cite{} in captions. Return the plain caption text only.
+
+table_latex_template: |
+  Convert the following structured table data to a LaTeX tabularx table
+  using booktabs style within a table[H] float.
+
+  HEADERS: {headers}
+  ROWS: {rows}
+  CAPTION: {caption}
+  LABEL: {label}
+
+  Use:
+  - \begin{tabularx}{\linewidth}{lXX...} (adjust X count to data)
+  - \toprule for top rule
+  - \rowh for header row shading
+  - \midrule for mid rule
+  - \addlinespace between rows
+  - \bottomrule for bottom rule
+  - Escape all special characters
+
+  Return the complete \begin{table}...\end{table} block.
+
+error_fix_template: |
+  A LuaLaTeX compilation produced the following error.
+  Analyze the error and the surrounding LaTeX context, then provide the corrected LaTeX.
+
+  ERROR MESSAGE:
+  {error_msg}
+
+  SURROUNDING CONTEXT (±5 lines):
+  {tex_context}
+
+  FULL ERROR CONTEXT FROM LOG:
+  {log_context}
+
+  Instructions:
+  1. Identify the root cause of the error
+  2. Provide the corrected LaTeX for the context lines
+  3. Explain the fix in one line comment above the corrected code
+
+  Return ONLY the corrected LaTeX lines (same number of lines as the context provided,
+  or fewer if lines must be deleted). No markdown, no explanation block.

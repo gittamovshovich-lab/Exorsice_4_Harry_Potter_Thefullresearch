@@ -1,0 +1,81 @@
+\xpg@aux {variant=american}{english}
+\contentsline {section}{\numberline {1}Introduction}{6}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Motivation}{6}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Scope and Contributions}{6}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Document Structure}{7}{subsection.1.3}%
+\contentsline {section}{\numberline {2}Theoretical Framework}{7}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Fictional World Systems Analysis}{7}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Layers of Analysis}{7}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Relevant AI/CS Paradigms}{8}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Hogwarts as a Distributed AI Platform}{8}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Architectural Overview}{8}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Node Types}{9}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Consistency and Consensus}{10}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}The Floo Network as a Distributed Messaging Protocol}{10}{subsection.3.4}%
+\contentsline {section}{\numberline {4}Magic as a Programmable API System}{10}{section.4}%
+\contentsline {subsection}{\numberline {4.1}The Spell as a Function}{11}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Spell Taxonomy as Type System}{11}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Counterspells as Input Validation and Error Handling}{12}{subsection.4.3}%
+\contentsline {section}{\numberline {5}The Sorting Hat as a Machine Learning Classifier}{12}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Classification Task Definition}{12}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Model Architecture}{13}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Bias and Fairness Analysis}{14}{subsection.5.3}%
+\contentsline {section}{\numberline {6}The Marauder's Map as a Real-Time Intelligence System}{14}{section.6}%
+\contentsline {subsection}{\numberline {6.1}System Architecture}{15}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Privacy Implications}{15}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Voldemort as an Adversarial Threat Model}{16}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Threat Actor Characterization}{16}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Adversarial ML Parallels}{16}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}AI Safety Implications}{17}{subsection.7.3}%
+\contentsline {section}{\numberline {8}Horcruxes as Distributed Redundancy and Fault Tolerance}{18}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Redundancy Architecture}{18}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Replication Strategy}{18}{subsection.8.2}%
+\contentsline {section}{\numberline {9}Ethical Dimensions: Magic, Power, and Algorithmic Governance}{20}{section.9}%
+\contentsline {subsection}{\numberline {9.1}The Ministry of Magic as AI Governance}{20}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}The Trace and Algorithmic Surveillance}{21}{subsection.9.2}%
+\contentsline {section}{\numberline {10}Conclusion}{21}{section.10}%
+\contentsline {subsection}{\numberline {10.1}Educational Implications}{21}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}Limitations}{21}{subsection.10.2}%
+\contentsline {subsection}{\numberline {10.3}Future Work}{22}{subsection.10.3}%
+\contentsline {section}{\numberline {11}The Pensieve as a Knowledge Graph and Memory Storage System}{22}{section.11}%
+\contentsline {subsection}{\numberline {11.1}Functional Description}{22}{subsection.11.1}%
+\contentsline {subsection}{\numberline {11.2}Knowledge Graph Properties}{23}{subsection.11.2}%
+\contentsline {subsection}{\numberline {11.3}Comparison to Modern Memory Systems}{23}{subsection.11.3}%
+\contentsline {subsection}{\numberline {11.4}Privacy and Consent in Episodic Memory Systems}{24}{subsection.11.4}%
+\contentsline {section}{\numberline {12}Occlumency and Legilimency as Adversarial Attack and Defence}{24}{section.12}%
+\contentsline {subsection}{\numberline {12.1}Legilimency as a Model Extraction Attack}{24}{subsection.12.1}%
+\contentsline {subsection}{\numberline {12.2}Occlumency as Certified Defence}{24}{subsection.12.2}%
+\contentsline {subsection}{\numberline {12.3}Snape as the Red-Team Engineer}{25}{subsection.12.3}%
+\contentsline {section}{\numberline {13}Quidditch as a Multi-Agent Reinforcement Learning Environment}{26}{section.13}%
+\contentsline {subsection}{\numberline {13.1}Game Structure as MDP}{26}{subsection.13.1}%
+\contentsline {subsection}{\numberline {13.2}Agent Role Decomposition}{26}{subsection.13.2}%
+\contentsline {subsection}{\numberline {13.3}The Snitch Dilemma as a Reward Shaping Problem}{27}{subsection.13.3}%
+\contentsline {section}{\numberline {14}Magical Creatures as Autonomous Agent Archetypes}{28}{section.14}%
+\contentsline {subsection}{\numberline {14.1}The Autonomy Spectrum}{28}{subsection.14.1}%
+\contentsline {subsection}{\numberline {14.2}Dementors as Reward-Maximising Agents}{29}{subsection.14.2}%
+\contentsline {subsection}{\numberline {14.3}Phoenixes as Self-Healing Agents}{29}{subsection.14.3}%
+\contentsline {section}{\numberline {15}Divination as Probabilistic Forecasting Under Deep Uncertainty}{30}{section.15}%
+\contentsline {subsection}{\numberline {15.1}The Forecasting Task}{30}{subsection.15.1}%
+\contentsline {subsection}{\numberline {15.2}Calibration Analysis}{30}{subsection.15.2}%
+\contentsline {subsection}{\numberline {15.3}The Prophecy as a Conditioning Event}{31}{subsection.15.3}%
+\contentsline {subsection}{\numberline {15.4}Comparative Performance: True Seer vs.\ Modern AI}{31}{subsection.15.4}%
+\contentsline {section}{\numberline {16}Methodology: Fictional Systems Analysis as a Formal Method}{32}{section.16}%
+\contentsline {subsection}{\numberline {16.1}Overview}{32}{subsection.16.1}%
+\contentsline {subsection}{\numberline {16.2}FSA Protocol}{32}{subsection.16.2}%
+\contentsline {subsection}{\numberline {16.3}Validity and Limitations}{32}{subsection.16.3}%
+\contentsline {subsection}{\numberline {16.4}Data Sources and Simulation Parameters}{33}{subsection.16.4}%
+\contentsline {section}{\numberline {17}Related Work}{34}{section.17}%
+\contentsline {subsection}{\numberline {17.1}Fictional Worlds in Computer Science Education}{34}{subsection.17.1}%
+\contentsline {subsection}{\numberline {17.2}AI Ethics Through Fiction}{34}{subsection.17.2}%
+\contentsline {subsection}{\numberline {17.3}Formal Analysis of Fictional Systems}{34}{subsection.17.3}%
+\contentsline {section}{\numberline {18}Extended Discussion: Implications for AI System Design}{35}{section.18}%
+\contentsline {subsection}{\numberline {18.1}What Fictional Systems Teach Us About Real AI}{35}{subsection.18.1}%
+\contentsline {subsection}{\numberline {18.2}The Alignment Problem Through a Narrative Lens}{35}{subsection.18.2}%
+\contentsline {subsection}{\numberline {18.3}Governance Lessons from the Ministry of Magic}{36}{subsection.18.3}%
+\contentsline {section}{References}{37}{Item.28}%
+\contentsline {section}{\numberline {A}Spell API Reference}{40}{appendix.A}%
+\contentsline {section}{\numberline {B}Agent System Architecture Diagram}{40}{appendix.B}%
+\contentsline {section}{\numberline {C}Master HP to CS/AI Analogy Reference}{42}{appendix.C}%
+\contentsline {section}{\numberline {D}Sorting Hat Classifier: Simulation Code Skeleton}{45}{appendix.D}%
+\contentsline {section}{\numberline {E}Glossary: HP Universe Terms and Their CS/AI Definitions}{48}{appendix.E}%
+\contentsfinish 

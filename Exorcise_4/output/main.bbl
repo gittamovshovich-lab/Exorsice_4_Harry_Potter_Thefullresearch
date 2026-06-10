@@ -1,0 +1,1647 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{rowling1997philosophers}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=c236f3af616d9810c2134d976f59235a}{%
+           family={Rowling},
+           familyi={R\bibinitperiod},
+           given={J.K.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {Bloomsbury}%
+      }
+      \strng{namehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \strng{bibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorbibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authornamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Harry Potter and the Philosopher's Stone}
+      \field{year}{1997}
+    \endentry
+    \entry{dijkstra1971hierarchical}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=2066778d476d4368455cb8e3ba6d03b4}{%
+           family={Dijkstra},
+           familyi={D\bibinitperiod},
+           given={Edsger\bibnamedelima W.},
+           giveni={E\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \strng{namehash}{2066778d476d4368455cb8e3ba6d03b4}
+      \strng{fullhash}{2066778d476d4368455cb8e3ba6d03b4}
+      \strng{fullhashraw}{2066778d476d4368455cb8e3ba6d03b4}
+      \strng{bibnamehash}{2066778d476d4368455cb8e3ba6d03b4}
+      \strng{authorbibnamehash}{2066778d476d4368455cb8e3ba6d03b4}
+      \strng{authornamehash}{2066778d476d4368455cb8e3ba6d03b4}
+      \strng{authorfullhash}{2066778d476d4368455cb8e3ba6d03b4}
+      \strng{authorfullhashraw}{2066778d476d4368455cb8e3ba6d03b4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Acta Informatica}
+      \field{number}{2}
+      \field{title}{Hierarchical Ordering of Sequential Processes}
+      \field{volume}{1}
+      \field{year}{1971}
+      \field{pages}{115\bibrangedash 138}
+      \range{pages}{24}
+    \endentry
+    \entry{lamport1982byzantine}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=5d77435450d10a850a5b58577b9a456b}{%
+           family={Lamport},
+           familyi={L\bibinitperiod},
+           given={Leslie},
+           giveni={L\bibinitperiod}}}%
+        {{hash=88bd932c15c4ae7b0f7652a409325659}{%
+           family={Shostak},
+           familyi={S\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod}}}%
+        {{hash=87523aad6a4881d07c4c00ef21114da5}{%
+           family={Pease},
+           familyi={P\bibinitperiod},
+           given={Marshall},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{413430fb3846d7facccddaff1effdd66}
+      \strng{fullhash}{413430fb3846d7facccddaff1effdd66}
+      \strng{fullhashraw}{413430fb3846d7facccddaff1effdd66}
+      \strng{bibnamehash}{413430fb3846d7facccddaff1effdd66}
+      \strng{authorbibnamehash}{413430fb3846d7facccddaff1effdd66}
+      \strng{authornamehash}{413430fb3846d7facccddaff1effdd66}
+      \strng{authorfullhash}{413430fb3846d7facccddaff1effdd66}
+      \strng{authorfullhashraw}{413430fb3846d7facccddaff1effdd66}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ACM Transactions on Programming Languages and Systems}
+      \field{number}{3}
+      \field{title}{The Byzantine Generals Problem}
+      \field{volume}{4}
+      \field{year}{1982}
+      \field{pages}{382\bibrangedash 401}
+      \range{pages}{20}
+    \endentry
+    \entry{tolkien1947monster}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=84577d441f5fc56c5c3ee96ac6871395}{%
+           family={Tolkien},
+           familyi={T\bibinitperiod},
+           given={J.R.R.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{84577d441f5fc56c5c3ee96ac6871395}
+      \strng{fullhash}{84577d441f5fc56c5c3ee96ac6871395}
+      \strng{fullhashraw}{84577d441f5fc56c5c3ee96ac6871395}
+      \strng{bibnamehash}{84577d441f5fc56c5c3ee96ac6871395}
+      \strng{authorbibnamehash}{84577d441f5fc56c5c3ee96ac6871395}
+      \strng{authornamehash}{84577d441f5fc56c5c3ee96ac6871395}
+      \strng{authorfullhash}{84577d441f5fc56c5c3ee96ac6871395}
+      \strng{authorfullhashraw}{84577d441f5fc56c5c3ee96ac6871395}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{On Fairy-Stories}
+      \field{year}{1947}
+    \endentry
+    \entry{anthropic2024agents}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f431db65cea024a5f19eab835afefee2}{%
+           family={{Anthropic}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{f431db65cea024a5f19eab835afefee2}
+      \strng{fullhash}{f431db65cea024a5f19eab835afefee2}
+      \strng{fullhashraw}{f431db65cea024a5f19eab835afefee2}
+      \strng{bibnamehash}{f431db65cea024a5f19eab835afefee2}
+      \strng{authorbibnamehash}{f431db65cea024a5f19eab835afefee2}
+      \strng{authornamehash}{f431db65cea024a5f19eab835afefee2}
+      \strng{authorfullhash}{f431db65cea024a5f19eab835afefee2}
+      \strng{authorfullhashraw}{f431db65cea024a5f19eab835afefee2}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.anthropic.com/research/building-effective-agents}}
+      \field{title}{Building Effective Agents}
+      \field{year}{2024}
+    \endentry
+    \entry{tanenbaum2007distributed}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=2414455c999bc471f803cd14fdea939d}{%
+           family={Tanenbaum},
+           familyi={T\bibinitperiod},
+           given={Andrew\bibnamedelima S.},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=63fcd374584d66d99158dfd680f50f2e}{%
+           family={Van\bibnamedelima Steen},
+           familyi={V\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={Maarten},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Upper Saddle River, NJ}%
+      }
+      \list{publisher}{1}{%
+        {Pearson Prentice Hall}%
+      }
+      \strng{namehash}{c0e356439e69c55e6551b8a7c0516755}
+      \strng{fullhash}{c0e356439e69c55e6551b8a7c0516755}
+      \strng{fullhashraw}{c0e356439e69c55e6551b8a7c0516755}
+      \strng{bibnamehash}{c0e356439e69c55e6551b8a7c0516755}
+      \strng{authorbibnamehash}{c0e356439e69c55e6551b8a7c0516755}
+      \strng{authornamehash}{c0e356439e69c55e6551b8a7c0516755}
+      \strng{authorfullhash}{c0e356439e69c55e6551b8a7c0516755}
+      \strng{authorfullhashraw}{c0e356439e69c55e6551b8a7c0516755}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2nd}
+      \field{title}{Distributed Systems: Principles and Paradigms}
+      \field{year}{2007}
+    \endentry
+    \entry{fielding2000rest}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=87dbbd44b3977c28b71d826a931add3e}{%
+           family={Fielding},
+           familyi={F\bibinitperiod},
+           given={Roy\bibnamedelima Thomas},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {University of California, Irvine}%
+      }
+      \strng{namehash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{fullhash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{fullhashraw}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{bibnamehash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{authorbibnamehash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{authornamehash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{authorfullhash}{87dbbd44b3977c28b71d826a931add3e}
+      \strng{authorfullhashraw}{87dbbd44b3977c28b71d826a931add3e}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Architectural Styles and the Design of Network-Based Software Architectures}
+      \field{type}{phdthesis}
+      \field{year}{2000}
+    \endentry
+    \entry{goodfellow2016deep}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=5d2585c11210cf1d4512e6e0a03ec315}{%
+           family={Goodfellow},
+           familyi={G\bibinitperiod},
+           given={Ian},
+           giveni={I\bibinitperiod}}}%
+        {{hash=40a8e4774982146adc2688546f54efb2}{%
+           family={Bengio},
+           familyi={B\bibinitperiod},
+           given={Yoshua},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=ccec1ccd2e1aa86960eb2e872c6b7020}{%
+           family={Courville},
+           familyi={C\bibinitperiod},
+           given={Aaron},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{fullhash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{fullhashraw}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{bibnamehash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{authorbibnamehash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{authornamehash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{authorfullhash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{authorfullhashraw}{3ae53fe582e8a815b118d26947eaa326}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Deep Learning}
+      \field{year}{2016}
+    \endentry
+    \entry{goodfellow2014explaining}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{hash=d4f74ef4c79f3bb1e51e378184d8850e}{%
+           family={Goodfellow},
+           familyi={G\bibinitperiod},
+           given={Ian\bibnamedelima J.},
+           giveni={I\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=8f128e70084608a2c29c497ebd794f87}{%
+           family={Shlens},
+           familyi={S\bibinitperiod},
+           given={Jonathon},
+           giveni={J\bibinitperiod}}}%
+        {{hash=ed568d9c3bb059e6bf22899fbf170f86}{%
+           family={Szegedy},
+           familyi={S\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{07b2928cf9addb6cf2d09332e9d7ce18}
+      \strng{fullhash}{07b2928cf9addb6cf2d09332e9d7ce18}
+      \strng{fullhashraw}{07b2928cf9addb6cf2d09332e9d7ce18}
+      \strng{bibnamehash}{07b2928cf9addb6cf2d09332e9d7ce18}
+      \strng{authorbibnamehash}{07b2928cf9addb6cf2d09332e9d7ce18}
+      \strng{authornamehash}{07b2928cf9addb6cf2d09332e9d7ce18}
+      \strng{authorfullhash}{07b2928cf9addb6cf2d09332e9d7ce18}
+      \strng{authorfullhashraw}{07b2928cf9addb6cf2d09332e9d7ce18}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Learning Representations (ICLR)}
+      \field{title}{Explaining and Harnessing Adversarial Examples}
+      \field{year}{2015}
+    \endentry
+    \entry{russell2019human}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=143fa183327d9fcd9de18eec99d6ca97}{%
+           family={Russell},
+           familyi={R\bibinitperiod},
+           given={Stuart},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Viking}%
+      }
+      \strng{namehash}{143fa183327d9fcd9de18eec99d6ca97}
+      \strng{fullhash}{143fa183327d9fcd9de18eec99d6ca97}
+      \strng{fullhashraw}{143fa183327d9fcd9de18eec99d6ca97}
+      \strng{bibnamehash}{143fa183327d9fcd9de18eec99d6ca97}
+      \strng{authorbibnamehash}{143fa183327d9fcd9de18eec99d6ca97}
+      \strng{authornamehash}{143fa183327d9fcd9de18eec99d6ca97}
+      \strng{authorfullhash}{143fa183327d9fcd9de18eec99d6ca97}
+      \strng{authorfullhashraw}{143fa183327d9fcd9de18eec99d6ca97}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Human Compatible: Artificial Intelligence and the Problem of Control}
+      \field{year}{2019}
+    \endentry
+    \entry{barocas2023fairness}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=cb55e045fbd37698b0b60a60b567ab83}{%
+           family={Barocas},
+           familyi={B\bibinitperiod},
+           given={Solon},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e771760b6d0d33f8b4dfd907d8d57ac2}{%
+           family={Hardt},
+           familyi={H\bibinitperiod},
+           given={Moritz},
+           giveni={M\bibinitperiod}}}%
+        {{hash=95dc795a2be14c50fb6a924acc135ff8}{%
+           family={Narayanan},
+           familyi={N\bibinitperiod},
+           given={Arvind},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{f6daa5fbad9e518e58da0fbc508936ba}
+      \strng{fullhash}{f6daa5fbad9e518e58da0fbc508936ba}
+      \strng{fullhashraw}{f6daa5fbad9e518e58da0fbc508936ba}
+      \strng{bibnamehash}{f6daa5fbad9e518e58da0fbc508936ba}
+      \strng{authorbibnamehash}{f6daa5fbad9e518e58da0fbc508936ba}
+      \strng{authornamehash}{f6daa5fbad9e518e58da0fbc508936ba}
+      \strng{authorfullhash}{f6daa5fbad9e518e58da0fbc508936ba}
+      \strng{authorfullhashraw}{f6daa5fbad9e518e58da0fbc508936ba}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Fairness and Machine Learning: Limitations and Opportunities}
+      \field{year}{2023}
+    \endentry
+    \entry{brewer2000towards}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=0bd1f649dbf7110fe95ba1833204085d}{%
+           family={Brewer},
+           familyi={B\bibinitperiod},
+           given={Eric\bibnamedelima A.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{0bd1f649dbf7110fe95ba1833204085d}
+      \strng{fullhash}{0bd1f649dbf7110fe95ba1833204085d}
+      \strng{fullhashraw}{0bd1f649dbf7110fe95ba1833204085d}
+      \strng{bibnamehash}{0bd1f649dbf7110fe95ba1833204085d}
+      \strng{authorbibnamehash}{0bd1f649dbf7110fe95ba1833204085d}
+      \strng{authornamehash}{0bd1f649dbf7110fe95ba1833204085d}
+      \strng{authorfullhash}{0bd1f649dbf7110fe95ba1833204085d}
+      \strng{authorfullhashraw}{0bd1f649dbf7110fe95ba1833204085d}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Principles of Distributed Computing (PODC)}
+      \field{title}{Towards Robust Distributed Systems}
+      \field{year}{2000}
+    \endentry
+    \entry{rowling1998chamber}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=c236f3af616d9810c2134d976f59235a}{%
+           family={Rowling},
+           familyi={R\bibinitperiod},
+           given={J.K.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {Bloomsbury}%
+      }
+      \strng{namehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \strng{bibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorbibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authornamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Harry Potter and the Chamber of Secrets}
+      \field{year}{1998}
+    \endentry
+    \entry{eugster2003many}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=114d652649a732dac58619b76d540fa5}{%
+           family={Eugster},
+           familyi={E\bibinitperiod},
+           given={Patrick\bibnamedelima Th.},
+           giveni={P\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=55851113066d84ac05821bbb2e3c80cc}{%
+           family={Felber},
+           familyi={F\bibinitperiod},
+           given={Pascal\bibnamedelima A.},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=6d84b5e8da24c645eb6bc438af7621c4}{%
+           family={Guerraoui},
+           familyi={G\bibinitperiod},
+           given={Rachid},
+           giveni={R\bibinitperiod}}}%
+        {{hash=43b428701b71e726f0f4000ea91297c8}{%
+           family={Kermarrec},
+           familyi={K\bibinitperiod},
+           given={Anne-Marie},
+           giveni={A\bibinithyphendelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{3a86d602e7957220bf8115648c1dd4ac}
+      \strng{fullhash}{e09ee5f427b3c033e9b42e6bd57fd0d3}
+      \strng{fullhashraw}{e09ee5f427b3c033e9b42e6bd57fd0d3}
+      \strng{bibnamehash}{3a86d602e7957220bf8115648c1dd4ac}
+      \strng{authorbibnamehash}{3a86d602e7957220bf8115648c1dd4ac}
+      \strng{authornamehash}{3a86d602e7957220bf8115648c1dd4ac}
+      \strng{authorfullhash}{e09ee5f427b3c033e9b42e6bd57fd0d3}
+      \strng{authorfullhashraw}{e09ee5f427b3c033e9b42e6bd57fd0d3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ACM Computing Surveys}
+      \field{number}{2}
+      \field{title}{The Many Faces of Publish/Subscribe}
+      \field{volume}{35}
+      \field{year}{2003}
+      \field{pages}{114\bibrangedash 131}
+      \range{pages}{18}
+    \endentry
+    \entry{saltzer1975protection}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a719626d86148a18f531a22673403d68}{%
+           family={Saltzer},
+           familyi={S\bibinitperiod},
+           given={Jerome\bibnamedelima H.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=83b584ef97b412d31b5b98583e54ef92}{%
+           family={Schroeder},
+           familyi={S\bibinitperiod},
+           given={Michael\bibnamedelima D.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \strng{namehash}{12a0d2bc83e0b5a594d1d1ed37207534}
+      \strng{fullhash}{12a0d2bc83e0b5a594d1d1ed37207534}
+      \strng{fullhashraw}{12a0d2bc83e0b5a594d1d1ed37207534}
+      \strng{bibnamehash}{12a0d2bc83e0b5a594d1d1ed37207534}
+      \strng{authorbibnamehash}{12a0d2bc83e0b5a594d1d1ed37207534}
+      \strng{authornamehash}{12a0d2bc83e0b5a594d1d1ed37207534}
+      \strng{authorfullhash}{12a0d2bc83e0b5a594d1d1ed37207534}
+      \strng{authorfullhashraw}{12a0d2bc83e0b5a594d1d1ed37207534}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the IEEE}
+      \field{number}{9}
+      \field{title}{The Protection of Information in Computer Systems}
+      \field{volume}{63}
+      \field{year}{1975}
+      \field{pages}{1278\bibrangedash 1308}
+      \range{pages}{31}
+    \endentry
+    \entry{goodenough1975exception}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=890723951dc0f348112c218d8f5e3229}{%
+           family={Goodenough},
+           familyi={G\bibinitperiod},
+           given={John\bibnamedelima B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \strng{namehash}{890723951dc0f348112c218d8f5e3229}
+      \strng{fullhash}{890723951dc0f348112c218d8f5e3229}
+      \strng{fullhashraw}{890723951dc0f348112c218d8f5e3229}
+      \strng{bibnamehash}{890723951dc0f348112c218d8f5e3229}
+      \strng{authorbibnamehash}{890723951dc0f348112c218d8f5e3229}
+      \strng{authornamehash}{890723951dc0f348112c218d8f5e3229}
+      \strng{authorfullhash}{890723951dc0f348112c218d8f5e3229}
+      \strng{authorfullhashraw}{890723951dc0f348112c218d8f5e3229}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Communications of the ACM}
+      \field{number}{12}
+      \field{title}{Exception Handling: Issues and a Proposed Notation}
+      \field{volume}{18}
+      \field{year}{1975}
+      \field{pages}{683\bibrangedash 696}
+      \range{pages}{14}
+    \endentry
+    \entry{breiman2001random}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=132b7100417675d55d5d4d8b244f7a34}{%
+           family={Breiman},
+           familyi={B\bibinitperiod},
+           given={Leo},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{fullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{fullhashraw}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{bibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorbibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authornamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorfullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorfullhashraw}{132b7100417675d55d5d4d8b244f7a34}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Machine Learning}
+      \field{number}{1}
+      \field{title}{Random Forests}
+      \field{volume}{45}
+      \field{year}{2001}
+      \field{pages}{5\bibrangedash 32}
+      \range{pages}{28}
+    \endentry
+    \entry{coulom2006efficient}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=ae7c83876ac79093e7c8ec77de300a9c}{%
+           family={Coulom},
+           familyi={C\bibinitperiod},
+           given={Rémi},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{ae7c83876ac79093e7c8ec77de300a9c}
+      \strng{fullhash}{ae7c83876ac79093e7c8ec77de300a9c}
+      \strng{fullhashraw}{ae7c83876ac79093e7c8ec77de300a9c}
+      \strng{bibnamehash}{ae7c83876ac79093e7c8ec77de300a9c}
+      \strng{authorbibnamehash}{ae7c83876ac79093e7c8ec77de300a9c}
+      \strng{authornamehash}{ae7c83876ac79093e7c8ec77de300a9c}
+      \strng{authorfullhash}{ae7c83876ac79093e7c8ec77de300a9c}
+      \strng{authorfullhashraw}{ae7c83876ac79093e7c8ec77de300a9c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Computers and Games}
+      \field{title}{Efficient Selectivity and Backup Operators in Monte-Carlo Tree Search}
+      \field{year}{2006}
+    \endentry
+    \entry{monarch2021human}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=aa219674126c06dd96a940a0484cc443}{%
+           family={Monarch},
+           familyi={M\bibinitperiod},
+           given={Robert\bibnamedelima Munro},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Manning Publications}%
+      }
+      \strng{namehash}{aa219674126c06dd96a940a0484cc443}
+      \strng{fullhash}{aa219674126c06dd96a940a0484cc443}
+      \strng{fullhashraw}{aa219674126c06dd96a940a0484cc443}
+      \strng{bibnamehash}{aa219674126c06dd96a940a0484cc443}
+      \strng{authorbibnamehash}{aa219674126c06dd96a940a0484cc443}
+      \strng{authornamehash}{aa219674126c06dd96a940a0484cc443}
+      \strng{authorfullhash}{aa219674126c06dd96a940a0484cc443}
+      \strng{authorfullhashraw}{aa219674126c06dd96a940a0484cc443}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Human-in-the-Loop Machine Learning}
+      \field{year}{2021}
+    \endentry
+    \entry{zhao2017men}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=cb42c4408633a5325cfa1f83f0c50aa9}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Jieyu},
+           giveni={J\bibinitperiod}}}%
+        {{hash=ed7ba810bd13657b7195f0d05f714306}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Tianlu},
+           giveni={T\bibinitperiod}}}%
+        {{hash=4eae627f48cf0890d0b603dc9c63bfeb}{%
+           family={Yatskar},
+           familyi={Y\bibinitperiod},
+           given={Mark},
+           giveni={M\bibinitperiod}}}%
+        {{hash=c6bb8774fe615f7556f32027557f9e5e}{%
+           family={Ordonez},
+           familyi={O\bibinitperiod},
+           given={Vicente},
+           giveni={V\bibinitperiod}}}%
+        {{hash=e92742530fcafbae797b45437638bb01}{%
+           family={Chang},
+           familyi={C\bibinitperiod},
+           given={Kai-Wei},
+           giveni={K\bibinithyphendelim W\bibinitperiod}}}%
+      }
+      \strng{namehash}{816d852ebae3f0d3218b6d201fd98ec9}
+      \strng{fullhash}{c3a5a4d1763f28e7510cdfa94f323d47}
+      \strng{fullhashraw}{c3a5a4d1763f28e7510cdfa94f323d47}
+      \strng{bibnamehash}{816d852ebae3f0d3218b6d201fd98ec9}
+      \strng{authorbibnamehash}{816d852ebae3f0d3218b6d201fd98ec9}
+      \strng{authornamehash}{816d852ebae3f0d3218b6d201fd98ec9}
+      \strng{authorfullhash}{c3a5a4d1763f28e7510cdfa94f323d47}
+      \strng{authorfullhashraw}{c3a5a4d1763f28e7510cdfa94f323d47}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Empirical Methods in Natural Language Processing (EMNLP)}
+      \field{title}{Men Also Like Shopping: Reducing Gender Bias Amplification using Corpus-Level Constraints}
+      \field{year}{2017}
+    \endentry
+    \entry{goodman2017european}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=f9305f3f36e8c90dc85b316469bf4f88}{%
+           family={Goodman},
+           familyi={G\bibinitperiod},
+           given={Bryce},
+           giveni={B\bibinitperiod}}}%
+        {{hash=9fe7a1a56ab9795fdb8535efac14a01a}{%
+           family={Flaxman},
+           familyi={F\bibinitperiod},
+           given={Seth},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{66f1fcbc09141a3634de7e5106fbbdef}
+      \strng{fullhash}{66f1fcbc09141a3634de7e5106fbbdef}
+      \strng{fullhashraw}{66f1fcbc09141a3634de7e5106fbbdef}
+      \strng{bibnamehash}{66f1fcbc09141a3634de7e5106fbbdef}
+      \strng{authorbibnamehash}{66f1fcbc09141a3634de7e5106fbbdef}
+      \strng{authornamehash}{66f1fcbc09141a3634de7e5106fbbdef}
+      \strng{authorfullhash}{66f1fcbc09141a3634de7e5106fbbdef}
+      \strng{authorfullhashraw}{66f1fcbc09141a3634de7e5106fbbdef}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{AI Magazine}
+      \field{number}{3}
+      \field{title}{European Union Regulations on Algorithmic Decision-Making and a ``Right to Explanation''}
+      \field{volume}{38}
+      \field{year}{2017}
+      \field{pages}{50\bibrangedash 57}
+      \range{pages}{8}
+    \endentry
+    \entry{rowling1999prisoner}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=c236f3af616d9810c2134d976f59235a}{%
+           family={Rowling},
+           familyi={R\bibinitperiod},
+           given={J.K.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {Bloomsbury}%
+      }
+      \strng{namehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \strng{bibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorbibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authornamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Harry Potter and the Prisoner of Azkaban}
+      \field{year}{1999}
+    \endentry
+    \entry{atzori2010internet}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=ad2aa762c0a8006a1914b9298952e5d8}{%
+           family={Atzori},
+           familyi={A\bibinitperiod},
+           given={Luigi},
+           giveni={L\bibinitperiod}}}%
+        {{hash=2dbff5b960cb21204fc50b6941f42947}{%
+           family={Iera},
+           familyi={I\bibinitperiod},
+           given={Antonio},
+           giveni={A\bibinitperiod}}}%
+        {{hash=04b46031fe439f48519cec659c1d7e36}{%
+           family={Morabito},
+           familyi={M\bibinitperiod},
+           given={Giacomo},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{d7d33a3e93b65ab811b96314bcf90b0a}
+      \strng{fullhash}{d7d33a3e93b65ab811b96314bcf90b0a}
+      \strng{fullhashraw}{d7d33a3e93b65ab811b96314bcf90b0a}
+      \strng{bibnamehash}{d7d33a3e93b65ab811b96314bcf90b0a}
+      \strng{authorbibnamehash}{d7d33a3e93b65ab811b96314bcf90b0a}
+      \strng{authornamehash}{d7d33a3e93b65ab811b96314bcf90b0a}
+      \strng{authorfullhash}{d7d33a3e93b65ab811b96314bcf90b0a}
+      \strng{authorfullhashraw}{d7d33a3e93b65ab811b96314bcf90b0a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computer Networks}
+      \field{number}{15}
+      \field{title}{The Internet of Things: A Survey}
+      \field{volume}{54}
+      \field{year}{2010}
+      \field{pages}{2787\bibrangedash 2805}
+      \range{pages}{19}
+    \endentry
+    \entry{li2014survey}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=080785ada1e5f26e0f3b036f2ab4018b}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Yancong},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=652c3f2e8911f9b120b7eee2b2cd4e7f}{%
+           family={Meng},
+           familyi={M\bibinitperiod},
+           given={Weiwei},
+           giveni={W\bibinitperiod}}}%
+        {{hash=3539710aa42121e37431f6786a50468b}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Chunxiao},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{ea8a47233d667f3bfacb387369db49be}
+      \strng{fullhash}{ea8a47233d667f3bfacb387369db49be}
+      \strng{fullhashraw}{ea8a47233d667f3bfacb387369db49be}
+      \strng{bibnamehash}{ea8a47233d667f3bfacb387369db49be}
+      \strng{authorbibnamehash}{ea8a47233d667f3bfacb387369db49be}
+      \strng{authornamehash}{ea8a47233d667f3bfacb387369db49be}
+      \strng{authorfullhash}{ea8a47233d667f3bfacb387369db49be}
+      \strng{authorfullhashraw}{ea8a47233d667f3bfacb387369db49be}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Computer Science and Mobile Computing}
+      \field{title}{A Survey on Entity Resolution}
+      \field{year}{2014}
+    \endentry
+    \entry{nissenbaum2010privacy}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=b87272f33535d7231ff18fbf708063a0}{%
+           family={Nissenbaum},
+           familyi={N\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Stanford, CA}%
+      }
+      \list{publisher}{1}{%
+        {Stanford University Press}%
+      }
+      \strng{namehash}{b87272f33535d7231ff18fbf708063a0}
+      \strng{fullhash}{b87272f33535d7231ff18fbf708063a0}
+      \strng{fullhashraw}{b87272f33535d7231ff18fbf708063a0}
+      \strng{bibnamehash}{b87272f33535d7231ff18fbf708063a0}
+      \strng{authorbibnamehash}{b87272f33535d7231ff18fbf708063a0}
+      \strng{authornamehash}{b87272f33535d7231ff18fbf708063a0}
+      \strng{authorfullhash}{b87272f33535d7231ff18fbf708063a0}
+      \strng{authorfullhashraw}{b87272f33535d7231ff18fbf708063a0}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Privacy in Context: Technology, Policy, and the Integrity of Social Life}
+      \field{year}{2010}
+    \endentry
+    \entry{chen2014study}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=f9d052e32540c1d8008e05e55c129e63}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Ping},
+           giveni={P\bibinitperiod}}}%
+        {{hash=af8065849231271a203312c27dc77064}{%
+           family={Desmet},
+           familyi={D\bibinitperiod},
+           given={Lieven},
+           giveni={L\bibinitperiod}}}%
+        {{hash=9a8ab2b95863502e0278d5192826a2a2}{%
+           family={Huygens},
+           familyi={H\bibinitperiod},
+           given={Christophe},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{cd2b0af5c08a24f30782958dafb043d2}
+      \strng{fullhash}{cd2b0af5c08a24f30782958dafb043d2}
+      \strng{fullhashraw}{cd2b0af5c08a24f30782958dafb043d2}
+      \strng{bibnamehash}{cd2b0af5c08a24f30782958dafb043d2}
+      \strng{authorbibnamehash}{cd2b0af5c08a24f30782958dafb043d2}
+      \strng{authornamehash}{cd2b0af5c08a24f30782958dafb043d2}
+      \strng{authorfullhash}{cd2b0af5c08a24f30782958dafb043d2}
+      \strng{authorfullhashraw}{cd2b0af5c08a24f30782958dafb043d2}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IFIP International Conference on Communications and Multimedia Security}
+      \field{title}{A Study on Advanced Persistent Threats}
+      \field{year}{2014}
+    \endentry
+    \entry{szegedy2013intriguing}{inproceedings}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{hash=ed568d9c3bb059e6bf22899fbf170f86}{%
+           family={Szegedy},
+           familyi={S\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+        {{hash=e9fec85bbce1b087a6ebefe26e73f7bf}{%
+           family={Zaremba},
+           familyi={Z\bibinitperiod},
+           given={Wojciech},
+           giveni={W\bibinitperiod}}}%
+        {{hash=8d569d1d5b8b5a7836017a98b430f959}{%
+           family={Sutskever},
+           familyi={S\bibinitperiod},
+           given={Ilya},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{048a39c9fb6a3ca7cb1f8f9b2a3885f2}
+      \strng{fullhash}{048a39c9fb6a3ca7cb1f8f9b2a3885f2}
+      \strng{fullhashraw}{048a39c9fb6a3ca7cb1f8f9b2a3885f2}
+      \strng{bibnamehash}{048a39c9fb6a3ca7cb1f8f9b2a3885f2}
+      \strng{authorbibnamehash}{048a39c9fb6a3ca7cb1f8f9b2a3885f2}
+      \strng{authornamehash}{048a39c9fb6a3ca7cb1f8f9b2a3885f2}
+      \strng{authorfullhash}{048a39c9fb6a3ca7cb1f8f9b2a3885f2}
+      \strng{authorfullhashraw}{048a39c9fb6a3ca7cb1f8f9b2a3885f2}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Learning Representations (ICLR)}
+      \field{title}{Intriguing Properties of Neural Networks}
+      \field{year}{2014}
+    \endentry
+    \entry{bostrom2014superintelligence}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=892acb64b0a9f67cbe51c2705c652a49}{%
+           family={Bostrom},
+           familyi={B\bibinitperiod},
+           given={Nick},
+           giveni={N\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{892acb64b0a9f67cbe51c2705c652a49}
+      \strng{fullhash}{892acb64b0a9f67cbe51c2705c652a49}
+      \strng{fullhashraw}{892acb64b0a9f67cbe51c2705c652a49}
+      \strng{bibnamehash}{892acb64b0a9f67cbe51c2705c652a49}
+      \strng{authorbibnamehash}{892acb64b0a9f67cbe51c2705c652a49}
+      \strng{authornamehash}{892acb64b0a9f67cbe51c2705c652a49}
+      \strng{authorfullhash}{892acb64b0a9f67cbe51c2705c652a49}
+      \strng{authorfullhashraw}{892acb64b0a9f67cbe51c2705c652a49}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Superintelligence: Paths, Dangers, Strategies}
+      \field{year}{2014}
+    \endentry
+    \entry{rowling2005halfblood}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=c236f3af616d9810c2134d976f59235a}{%
+           family={Rowling},
+           familyi={R\bibinitperiod},
+           given={J.K.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {Bloomsbury}%
+      }
+      \strng{namehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \strng{bibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorbibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authornamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \field{extraname}{4}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Harry Potter and the Half-Blood Prince}
+      \field{year}{2005}
+    \endentry
+    \entry{bernstein1987concurrency}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=1f65631b3e9a886e5bb27b5f18828316}{%
+           family={Bernstein},
+           familyi={B\bibinitperiod},
+           given={Philip\bibnamedelima A.},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=808a457a96222ecfe77029a1500cce9f}{%
+           family={Hadzilacos},
+           familyi={H\bibinitperiod},
+           given={Vassos},
+           giveni={V\bibinitperiod}}}%
+        {{hash=89c73c6f0e4d71ccf6f16f7607bac96d}{%
+           family={Goodman},
+           familyi={G\bibinitperiod},
+           given={Nathan},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{fa3331ef0a3df8698b1f33bc3cfc2b8d}
+      \strng{fullhash}{fa3331ef0a3df8698b1f33bc3cfc2b8d}
+      \strng{fullhashraw}{fa3331ef0a3df8698b1f33bc3cfc2b8d}
+      \strng{bibnamehash}{fa3331ef0a3df8698b1f33bc3cfc2b8d}
+      \strng{authorbibnamehash}{fa3331ef0a3df8698b1f33bc3cfc2b8d}
+      \strng{authornamehash}{fa3331ef0a3df8698b1f33bc3cfc2b8d}
+      \strng{authorfullhash}{fa3331ef0a3df8698b1f33bc3cfc2b8d}
+      \strng{authorfullhashraw}{fa3331ef0a3df8698b1f33bc3cfc2b8d}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Addison-Wesley}
+      \field{title}{Concurrency Control and Recovery in Database Systems}
+      \field{year}{1987}
+    \endentry
+    \entry{rowling2000goblet}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=c236f3af616d9810c2134d976f59235a}{%
+           family={Rowling},
+           familyi={R\bibinitperiod},
+           given={J.K.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {Bloomsbury}%
+      }
+      \strng{namehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \strng{bibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorbibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authornamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \field{extraname}{5}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Harry Potter and the Goblet of Fire}
+      \field{year}{2000}
+    \endentry
+    \entry{dafoe2018ai}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=f8465387f1aef0e52a00f2712e5f31a1}{%
+           family={Dafoe},
+           familyi={D\bibinitperiod},
+           given={Allan},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{f8465387f1aef0e52a00f2712e5f31a1}
+      \strng{fullhash}{f8465387f1aef0e52a00f2712e5f31a1}
+      \strng{fullhashraw}{f8465387f1aef0e52a00f2712e5f31a1}
+      \strng{bibnamehash}{f8465387f1aef0e52a00f2712e5f31a1}
+      \strng{authorbibnamehash}{f8465387f1aef0e52a00f2712e5f31a1}
+      \strng{authornamehash}{f8465387f1aef0e52a00f2712e5f31a1}
+      \strng{authorfullhash}{f8465387f1aef0e52a00f2712e5f31a1}
+      \strng{authorfullhashraw}{f8465387f1aef0e52a00f2712e5f31a1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Future of Humanity Institute, University of Oxford}
+      \field{title}{AI Governance: A Research Agenda}
+      \field{year}{2018}
+    \endentry
+    \entry{stigler1971theory}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=3e27ef99bf72db975408034556b655be}{%
+           family={Stigler},
+           familyi={S\bibinitperiod},
+           given={George\bibnamedelima J.},
+           giveni={G\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{3e27ef99bf72db975408034556b655be}
+      \strng{fullhash}{3e27ef99bf72db975408034556b655be}
+      \strng{fullhashraw}{3e27ef99bf72db975408034556b655be}
+      \strng{bibnamehash}{3e27ef99bf72db975408034556b655be}
+      \strng{authorbibnamehash}{3e27ef99bf72db975408034556b655be}
+      \strng{authornamehash}{3e27ef99bf72db975408034556b655be}
+      \strng{authorfullhash}{3e27ef99bf72db975408034556b655be}
+      \strng{authorfullhashraw}{3e27ef99bf72db975408034556b655be}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Bell Journal of Economics and Management Science}
+      \field{number}{1}
+      \field{title}{The Theory of Economic Regulation}
+      \field{volume}{2}
+      \field{year}{1971}
+      \field{pages}{3\bibrangedash 21}
+      \range{pages}{19}
+    \endentry
+    \entry{eubanks2018automating}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=0020f5730e493356866f176531317b68}{%
+           family={Eubanks},
+           familyi={E\bibinitperiod},
+           given={Virginia},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {St.\ Martin's Press}%
+      }
+      \strng{namehash}{0020f5730e493356866f176531317b68}
+      \strng{fullhash}{0020f5730e493356866f176531317b68}
+      \strng{fullhashraw}{0020f5730e493356866f176531317b68}
+      \strng{bibnamehash}{0020f5730e493356866f176531317b68}
+      \strng{authorbibnamehash}{0020f5730e493356866f176531317b68}
+      \strng{authornamehash}{0020f5730e493356866f176531317b68}
+      \strng{authorfullhash}{0020f5730e493356866f176531317b68}
+      \strng{authorfullhashraw}{0020f5730e493356866f176531317b68}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Automating Inequality: How High-Tech Tools Profile, Police, and Punish the Poor}
+      \field{year}{2018}
+    \endentry
+    \entry{gillespie2018custodians}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=ce36d4965a00d6cc54683c17c8f2101e}{%
+           family={Gillespie},
+           familyi={G\bibinitperiod},
+           given={Tarleton},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{ce36d4965a00d6cc54683c17c8f2101e}
+      \strng{fullhash}{ce36d4965a00d6cc54683c17c8f2101e}
+      \strng{fullhashraw}{ce36d4965a00d6cc54683c17c8f2101e}
+      \strng{bibnamehash}{ce36d4965a00d6cc54683c17c8f2101e}
+      \strng{authorbibnamehash}{ce36d4965a00d6cc54683c17c8f2101e}
+      \strng{authornamehash}{ce36d4965a00d6cc54683c17c8f2101e}
+      \strng{authorfullhash}{ce36d4965a00d6cc54683c17c8f2101e}
+      \strng{authorfullhashraw}{ce36d4965a00d6cc54683c17c8f2101e}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Yale University Press}
+      \field{title}{Custodians of the Internet: Platforms, Content Moderation, and the Hidden Decisions That Shape Social Media}
+      \field{year}{2018}
+    \endentry
+    \entry{barabasi1999emergence}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=15bacd7ddfc866c5dd96976d4b0244d5}{%
+           family={Barabási},
+           familyi={B\bibinitperiod},
+           given={Albert-László},
+           giveni={A\bibinithyphendelim L\bibinitperiod}}}%
+        {{hash=d85e8d2b76e8626b1a45373f4e027914}{%
+           family={Albert},
+           familyi={A\bibinitperiod},
+           given={Réka},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{b4063d5171bad9750494dbdb05406431}
+      \strng{fullhash}{b4063d5171bad9750494dbdb05406431}
+      \strng{fullhashraw}{b4063d5171bad9750494dbdb05406431}
+      \strng{bibnamehash}{b4063d5171bad9750494dbdb05406431}
+      \strng{authorbibnamehash}{b4063d5171bad9750494dbdb05406431}
+      \strng{authornamehash}{b4063d5171bad9750494dbdb05406431}
+      \strng{authorfullhash}{b4063d5171bad9750494dbdb05406431}
+      \strng{authorfullhashraw}{b4063d5171bad9750494dbdb05406431}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Science}
+      \field{number}{5439}
+      \field{title}{Emergence of Scaling in Random Networks}
+      \field{volume}{286}
+      \field{year}{1999}
+      \field{pages}{509\bibrangedash 512}
+      \range{pages}{4}
+    \endentry
+    \entry{graves2016hybrid}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{hash=dfca94b0427da7f9088af596e23b46c0}{%
+           family={Graves},
+           familyi={G\bibinitperiod},
+           given={Alex},
+           giveni={A\bibinitperiod}}}%
+        {{hash=f96594cc1d20df4a987bf8b9770d1ef0}{%
+           family={Wayne},
+           familyi={W\bibinitperiod},
+           given={Greg},
+           giveni={G\bibinitperiod}}}%
+        {{hash=745ec7c2fc050c47e2b7e40a3ea7bd3d}{%
+           family={Reynolds},
+           familyi={R\bibinitperiod},
+           given={Malcolm},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{c3cf64e2c5dcd76dd586bef0885dff3d}
+      \strng{fullhash}{c3cf64e2c5dcd76dd586bef0885dff3d}
+      \strng{fullhashraw}{c3cf64e2c5dcd76dd586bef0885dff3d}
+      \strng{bibnamehash}{c3cf64e2c5dcd76dd586bef0885dff3d}
+      \strng{authorbibnamehash}{c3cf64e2c5dcd76dd586bef0885dff3d}
+      \strng{authornamehash}{c3cf64e2c5dcd76dd586bef0885dff3d}
+      \strng{authorfullhash}{c3cf64e2c5dcd76dd586bef0885dff3d}
+      \strng{authorfullhashraw}{c3cf64e2c5dcd76dd586bef0885dff3d}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{title}{Hybrid Computing Using a Neural Network with Dynamic External Memory}
+      \field{volume}{538}
+      \field{year}{2016}
+      \field{pages}{471\bibrangedash 476}
+      \range{pages}{6}
+    \endentry
+    \entry{rowling2003phoenix}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=c236f3af616d9810c2134d976f59235a}{%
+           family={Rowling},
+           familyi={R\bibinitperiod},
+           given={J.K.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {Bloomsbury}%
+      }
+      \strng{namehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{fullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \strng{bibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorbibnamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authornamehash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhash}{c236f3af616d9810c2134d976f59235a}
+      \strng{authorfullhashraw}{c236f3af616d9810c2134d976f59235a}
+      \field{extraname}{6}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Harry Potter and the Order of the Phoenix}
+      \field{year}{2003}
+    \endentry
+    \entry{cohen2019certified}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=cac269ad7bcb68d9224c66cf4554bb97}{%
+           family={Cohen},
+           familyi={C\bibinitperiod},
+           given={Jeremy\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=625622beae85d5f357605ad44597fe78}{%
+           family={Rosenfeld},
+           familyi={R\bibinitperiod},
+           given={Elan},
+           giveni={E\bibinitperiod}}}%
+        {{hash=0288715a83a3349e44f9292c5c2149f7}{%
+           family={Kolter},
+           familyi={K\bibinitperiod},
+           given={J.\bibnamedelimi Zico},
+           giveni={J\bibinitperiod\bibinitdelim Z\bibinitperiod}}}%
+      }
+      \strng{namehash}{29d909faa354af7d44a3a114138b3ddf}
+      \strng{fullhash}{29d909faa354af7d44a3a114138b3ddf}
+      \strng{fullhashraw}{29d909faa354af7d44a3a114138b3ddf}
+      \strng{bibnamehash}{29d909faa354af7d44a3a114138b3ddf}
+      \strng{authorbibnamehash}{29d909faa354af7d44a3a114138b3ddf}
+      \strng{authornamehash}{29d909faa354af7d44a3a114138b3ddf}
+      \strng{authorfullhash}{29d909faa354af7d44a3a114138b3ddf}
+      \strng{authorfullhashraw}{29d909faa354af7d44a3a114138b3ddf}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Machine Learning (ICML)}
+      \field{title}{Certified Adversarial Robustness via Randomized Smoothing}
+      \field{year}{2019}
+    \endentry
+    \entry{graves2010penetration}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=5ee01926b4dd5a44241d5a17b2aedaf2}{%
+           family={Wilhelm},
+           familyi={W\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=2a1acd8e77d5cf9ffe08204c498a2da6}{%
+           family={Andress},
+           familyi={A\bibinitperiod},
+           given={Jason},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Syngress}%
+      }
+      \strng{namehash}{379dc4eae3c0c48922f4c86114fb51e8}
+      \strng{fullhash}{379dc4eae3c0c48922f4c86114fb51e8}
+      \strng{fullhashraw}{379dc4eae3c0c48922f4c86114fb51e8}
+      \strng{bibnamehash}{379dc4eae3c0c48922f4c86114fb51e8}
+      \strng{authorbibnamehash}{379dc4eae3c0c48922f4c86114fb51e8}
+      \strng{authornamehash}{379dc4eae3c0c48922f4c86114fb51e8}
+      \strng{authorfullhash}{379dc4eae3c0c48922f4c86114fb51e8}
+      \strng{authorfullhashraw}{379dc4eae3c0c48922f4c86114fb51e8}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Ninja Hacking: Unconventional Penetration Testing Tactics and Techniques}
+      \field{year}{2010}
+    \endentry
+    \entry{bellman1957dynamic}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=7bb51e859e70aaedef4ed1f3bb67779b}{%
+           family={Bellman},
+           familyi={B\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{fullhash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{fullhashraw}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{bibnamehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authorbibnamehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authornamehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authorfullhash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authorfullhashraw}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Mathematics and Mechanics}
+      \field{number}{5}
+      \field{title}{A Markovian Decision Process}
+      \field{volume}{6}
+      \field{year}{1957}
+      \field{pages}{679\bibrangedash 684}
+      \range{pages}{6}
+    \endentry
+    \entry{stone2000multiagent}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=3f42a499da2cddc0bae71b76c81f7c46}{%
+           family={Stone},
+           familyi={S\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod}}}%
+        {{hash=108bc6e5f71a32699fcf07b7e8957310}{%
+           family={Veloso},
+           familyi={V\bibinitperiod},
+           given={Manuela},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{9c7786bb754f0f2f8eaa8d6315b19ae0}
+      \strng{fullhash}{9c7786bb754f0f2f8eaa8d6315b19ae0}
+      \strng{fullhashraw}{9c7786bb754f0f2f8eaa8d6315b19ae0}
+      \strng{bibnamehash}{9c7786bb754f0f2f8eaa8d6315b19ae0}
+      \strng{authorbibnamehash}{9c7786bb754f0f2f8eaa8d6315b19ae0}
+      \strng{authornamehash}{9c7786bb754f0f2f8eaa8d6315b19ae0}
+      \strng{authorfullhash}{9c7786bb754f0f2f8eaa8d6315b19ae0}
+      \strng{authorfullhashraw}{9c7786bb754f0f2f8eaa8d6315b19ae0}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Autonomous Robots}
+      \field{number}{3}
+      \field{title}{Multiagent Systems: A Survey from a Machine Learning Perspective}
+      \field{volume}{8}
+      \field{year}{2000}
+      \field{pages}{345\bibrangedash 383}
+      \range{pages}{39}
+    \endentry
+    \entry{amodei2016concrete}{inproceedings}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{hash=1e6adbf36ab730cd5fdadb838b4d2667}{%
+           family={Amodei},
+           familyi={A\bibinitperiod},
+           given={Dario},
+           giveni={D\bibinitperiod}}}%
+        {{hash=78be47e08348476a254b1217fd9041ca}{%
+           family={Olah},
+           familyi={O\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod}}}%
+        {{hash=fe7a7e80c1857d185d3ab01f15fe584d}{%
+           family={Steinhardt},
+           familyi={S\bibinitperiod},
+           given={Jacob},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{9041e5b7fcd2c692fcbbf4a9cdaae433}
+      \strng{fullhash}{9041e5b7fcd2c692fcbbf4a9cdaae433}
+      \strng{fullhashraw}{9041e5b7fcd2c692fcbbf4a9cdaae433}
+      \strng{bibnamehash}{9041e5b7fcd2c692fcbbf4a9cdaae433}
+      \strng{authorbibnamehash}{9041e5b7fcd2c692fcbbf4a9cdaae433}
+      \strng{authornamehash}{9041e5b7fcd2c692fcbbf4a9cdaae433}
+      \strng{authorfullhash}{9041e5b7fcd2c692fcbbf4a9cdaae433}
+      \strng{authorfullhashraw}{9041e5b7fcd2c692fcbbf4a9cdaae433}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{arXiv preprint arXiv:1606.06565}
+      \field{title}{Concrete Problems in AI Safety}
+      \field{year}{2016}
+    \endentry
+    \entry{wooldridge1995intelligent}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=1dbead6bb535576afc14adfe5a5c42bb}{%
+           family={Wooldridge},
+           familyi={W\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=1fb1b859fa7fe89eeae563907c07b4e4}{%
+           family={Jennings},
+           familyi={J\bibinitperiod},
+           given={Nicholas\bibnamedelima R.},
+           giveni={N\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{0f977bb6eef94504949d95c01854cc2f}
+      \strng{fullhash}{0f977bb6eef94504949d95c01854cc2f}
+      \strng{fullhashraw}{0f977bb6eef94504949d95c01854cc2f}
+      \strng{bibnamehash}{0f977bb6eef94504949d95c01854cc2f}
+      \strng{authorbibnamehash}{0f977bb6eef94504949d95c01854cc2f}
+      \strng{authornamehash}{0f977bb6eef94504949d95c01854cc2f}
+      \strng{authorfullhash}{0f977bb6eef94504949d95c01854cc2f}
+      \strng{authorfullhashraw}{0f977bb6eef94504949d95c01854cc2f}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Knowledge Engineering Review}
+      \field{number}{2}
+      \field{title}{Intelligent Agents: Theory and Practice}
+      \field{volume}{10}
+      \field{year}{1995}
+      \field{pages}{115\bibrangedash 152}
+      \range{pages}{38}
+    \endentry
+    \entry{gneiting2007probabilistic}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=cf94799d213c0ab2fd2012473da7440b}{%
+           family={Gneiting},
+           familyi={G\bibinitperiod},
+           given={Tilmann},
+           giveni={T\bibinitperiod}}}%
+        {{hash=205b9f60128ee13642fa79b6f1330d63}{%
+           family={Raftery},
+           familyi={R\bibinitperiod},
+           given={Adrian\bibnamedelima E.},
+           giveni={A\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \strng{namehash}{e1cf3b58d0c2bb5af66e55c7f264277d}
+      \strng{fullhash}{e1cf3b58d0c2bb5af66e55c7f264277d}
+      \strng{fullhashraw}{e1cf3b58d0c2bb5af66e55c7f264277d}
+      \strng{bibnamehash}{e1cf3b58d0c2bb5af66e55c7f264277d}
+      \strng{authorbibnamehash}{e1cf3b58d0c2bb5af66e55c7f264277d}
+      \strng{authornamehash}{e1cf3b58d0c2bb5af66e55c7f264277d}
+      \strng{authorfullhash}{e1cf3b58d0c2bb5af66e55c7f264277d}
+      \strng{authorfullhashraw}{e1cf3b58d0c2bb5af66e55c7f264277d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the American Statistical Association}
+      \field{number}{477}
+      \field{title}{Strictly Proper Scoring Rules, Prediction, and Estimation}
+      \field{volume}{102}
+      \field{year}{2007}
+      \field{pages}{359\bibrangedash 378}
+      \range{pages}{20}
+    \endentry
+    \entry{goodhart1975problems}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=99db53e962668feb007d9a6aa4309702}{%
+           family={Goodhart},
+           familyi={G\bibinitperiod},
+           given={Charles\bibnamedelima A.E.},
+           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{99db53e962668feb007d9a6aa4309702}
+      \strng{fullhash}{99db53e962668feb007d9a6aa4309702}
+      \strng{fullhashraw}{99db53e962668feb007d9a6aa4309702}
+      \strng{bibnamehash}{99db53e962668feb007d9a6aa4309702}
+      \strng{authorbibnamehash}{99db53e962668feb007d9a6aa4309702}
+      \strng{authornamehash}{99db53e962668feb007d9a6aa4309702}
+      \strng{authorfullhash}{99db53e962668feb007d9a6aa4309702}
+      \strng{authorfullhashraw}{99db53e962668feb007d9a6aa4309702}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Papers in Monetary Economics}
+      \field{title}{Problems of Monetary Management: The UK Experience}
+      \field{volume}{1}
+      \field{year}{1975}
+    \endentry
+    \entry{papadimitriou2003turing}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=b3b407bb63367a850366076095ee1970}{%
+           family={Papadimitriou},
+           familyi={P\bibinitperiod},
+           given={Christos\bibnamedelima H.},
+           giveni={C\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{b3b407bb63367a850366076095ee1970}
+      \strng{fullhash}{b3b407bb63367a850366076095ee1970}
+      \strng{fullhashraw}{b3b407bb63367a850366076095ee1970}
+      \strng{bibnamehash}{b3b407bb63367a850366076095ee1970}
+      \strng{authorbibnamehash}{b3b407bb63367a850366076095ee1970}
+      \strng{authornamehash}{b3b407bb63367a850366076095ee1970}
+      \strng{authorfullhash}{b3b407bb63367a850366076095ee1970}
+      \strng{authorfullhashraw}{b3b407bb63367a850366076095ee1970}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Turing: A Novel about Computation}
+      \field{year}{2003}
+    \endentry
+    \entry{asimov1942runaround}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=60cc0a9f62283d12da66fee328636cc8}{%
+           family={Asimov},
+           familyi={A\bibinitperiod},
+           given={Isaac},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{60cc0a9f62283d12da66fee328636cc8}
+      \strng{fullhash}{60cc0a9f62283d12da66fee328636cc8}
+      \strng{fullhashraw}{60cc0a9f62283d12da66fee328636cc8}
+      \strng{bibnamehash}{60cc0a9f62283d12da66fee328636cc8}
+      \strng{authorbibnamehash}{60cc0a9f62283d12da66fee328636cc8}
+      \strng{authornamehash}{60cc0a9f62283d12da66fee328636cc8}
+      \strng{authorfullhash}{60cc0a9f62283d12da66fee328636cc8}
+      \strng{authorfullhashraw}{60cc0a9f62283d12da66fee328636cc8}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Astounding Science Fiction}
+      \field{title}{Runaround}
+      \field{year}{1942}
+    \endentry
+    \entry{turing1950computing}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=1210277649f3c7541e2750ee21da6237}{%
+           family={Turing},
+           familyi={T\bibinitperiod},
+           given={Alan\bibnamedelima M.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{1210277649f3c7541e2750ee21da6237}
+      \strng{fullhash}{1210277649f3c7541e2750ee21da6237}
+      \strng{fullhashraw}{1210277649f3c7541e2750ee21da6237}
+      \strng{bibnamehash}{1210277649f3c7541e2750ee21da6237}
+      \strng{authorbibnamehash}{1210277649f3c7541e2750ee21da6237}
+      \strng{authornamehash}{1210277649f3c7541e2750ee21da6237}
+      \strng{authorfullhash}{1210277649f3c7541e2750ee21da6237}
+      \strng{authorfullhashraw}{1210277649f3c7541e2750ee21da6237}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mind}
+      \field{number}{236}
+      \field{title}{Computing Machinery and Intelligence}
+      \field{volume}{59}
+      \field{year}{1950}
+      \field{pages}{433\bibrangedash 460}
+      \range{pages}{28}
+    \endentry
+    \entry{del2004star}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=2c9aa3fb765c626325f276678e377ba4}{%
+           family={Beaver},
+           familyi={B\bibinitperiod},
+           given={Travis\bibnamedelima S.},
+           giveni={T\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{408c7403b2bb3d1732506c6df9683190}
+      \strng{fullhash}{408c7403b2bb3d1732506c6df9683190}
+      \strng{fullhashraw}{408c7403b2bb3d1732506c6df9683190}
+      \strng{bibnamehash}{408c7403b2bb3d1732506c6df9683190}
+      \strng{authorbibnamehash}{408c7403b2bb3d1732506c6df9683190}
+      \strng{authornamehash}{408c7403b2bb3d1732506c6df9683190}
+      \strng{authorfullhash}{408c7403b2bb3d1732506c6df9683190}
+      \strng{authorfullhashraw}{408c7403b2bb3d1732506c6df9683190}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Interdisciplinary Studies in Engineering}
+      \field{title}{Death Star Exhaust Port: Structural Failure Analysis}
+      \field{year}{2004}
+    \endentry
+    \entry{gleiser2007network}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=d80c4090f3718a256b7aab19d3768d67}{%
+           family={Gleiser},
+           familyi={G\bibinitperiod},
+           given={Pablo\bibnamedelima M.},
+           giveni={P\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{d80c4090f3718a256b7aab19d3768d67}
+      \strng{fullhash}{d80c4090f3718a256b7aab19d3768d67}
+      \strng{fullhashraw}{d80c4090f3718a256b7aab19d3768d67}
+      \strng{bibnamehash}{d80c4090f3718a256b7aab19d3768d67}
+      \strng{authorbibnamehash}{d80c4090f3718a256b7aab19d3768d67}
+      \strng{authornamehash}{d80c4090f3718a256b7aab19d3768d67}
+      \strng{authorfullhash}{d80c4090f3718a256b7aab19d3768d67}
+      \strng{authorfullhashraw}{d80c4090f3718a256b7aab19d3768d67}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Statistical Mechanics: Theory and Experiment}
+      \field{number}{09}
+      \field{title}{How to Become a Superhero}
+      \field{volume}{2007}
+      \field{year}{2007}
+    \endentry
+    \entry{pedregosa2011scikit}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{hash=bab4e5caee2d67831e464ce575022b37}{%
+           family={Pedregosa},
+           familyi={P\bibinitperiod},
+           given={Fabian},
+           giveni={F\bibinitperiod}}}%
+        {{hash=cfa3239dded54488f9a82a5718d5b927}{%
+           family={Varoquaux},
+           familyi={V\bibinitperiod},
+           given={Gaël},
+           giveni={G\bibinitperiod}}}%
+        {{hash=12ebe424e1c87de156c57e8fa7683f46}{%
+           family={Gramfort},
+           familyi={G\bibinitperiod},
+           given={Alexandre},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{026cfc129149d06bacef9a7806267d69}
+      \strng{fullhash}{026cfc129149d06bacef9a7806267d69}
+      \strng{fullhashraw}{026cfc129149d06bacef9a7806267d69}
+      \strng{bibnamehash}{026cfc129149d06bacef9a7806267d69}
+      \strng{authorbibnamehash}{026cfc129149d06bacef9a7806267d69}
+      \strng{authornamehash}{026cfc129149d06bacef9a7806267d69}
+      \strng{authorfullhash}{026cfc129149d06bacef9a7806267d69}
+      \strng{authorfullhashraw}{026cfc129149d06bacef9a7806267d69}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Machine Learning Research}
+      \field{title}{Scikit-learn: Machine Learning in Python}
+      \field{volume}{12}
+      \field{year}{2011}
+      \field{pages}{2825\bibrangedash 2830}
+      \range{pages}{6}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

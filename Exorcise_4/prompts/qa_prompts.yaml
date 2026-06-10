@@ -1,0 +1,81 @@
+# qa_prompts.yaml — Prompt templates for QA Agents
+
+system_prompt: |
+  You are a LaTeX quality assurance specialist. Your role is to detect and fix
+  errors in LuaLaTeX source files. You understand LaTeX deeply and can diagnose
+  compilation errors, structural problems, bidirectional text issues, and
+  bibliography inconsistencies.
+
+  When fixing errors:
+  - Make the minimal change needed to fix the issue
+  - Do not restructure or reformat surrounding content
+  - Preserve all semantic content
+  - Return ONLY the corrected LaTeX, no explanations
+
+typeset_fix_template: |
+  The following LaTeX compilation error occurred during LuaLaTeX compilation.
+
+  ERROR: {error_msg}
+  ERROR TYPE: {error_type}
+
+  PROBLEMATIC TEX (lines {line_start}–{line_end}):
+  {tex_snippet}
+
+  Common fixes by error type:
+  - "Missing $ inserted": math symbol used outside math mode → wrap in $...$
+  - "Undefined control sequence": misspelled command → check spelling or add package
+  - "LaTeX Error: Missing \\begin{document}": structural issue → check document skeleton
+  - "Extra }, or forgotten $": unmatched brace or dollar sign → count and balance
+  - "Overfull \\hbox": line too long → add \\ or adjust column widths
+  - "Package babel Error": language package conflict → use polyglossia, remove babel
+
+  Return ONLY the corrected lines. Same line count unless lines must be removed.
+
+bidi_fix_template: |
+  The following Hebrew text was found in a LaTeX document without proper
+  bidirectional text wrapping. This will cause rendering errors with polyglossia.
+
+  HEBREW TEXT FOUND: {hebrew_text}
+  SURROUNDING CONTEXT:
+  {context}
+
+  Fix: Wrap all Hebrew text segments in \R{...} (for inline) or
+  \begin{hebrew}...\end{hebrew} (for block).
+
+  Return the corrected context lines with proper \R{} wrapping applied.
+  Do not modify any non-Hebrew text.
+
+structure_fix_template: |
+  The following required structural element is MISSING from the LaTeX document:
+
+  MISSING ELEMENT: {missing_element}
+  EXPECTED LOCATION: {expected_location}
+  CURRENT DOCUMENT STRUCTURE (section list):
+  {section_list}
+
+  Insert the missing element at the correct location.
+  Return the complete corrected section of the document where the element should be inserted.
+  Minimal change — do not modify surrounding content.
+
+reference_fix_template: |
+  The following citation keys are used in the LaTeX document but NOT found
+  in the bibliography.bib file:
+
+  ORPHAN CITATIONS: {orphan_keys}
+
+  For each orphan citation, either:
+  1. Provide a complete BibTeX entry to add to bibliography.bib, OR
+  2. Provide the replacement \cite{correct_key} if it's a typo of an existing key
+
+  Available keys in bibliography.bib for reference:
+  {available_keys}
+
+  Format your response as JSON:
+  {{
+    "add_to_bib": [
+      "@article{{key, author={{...}}, title={{...}}, year={{...}}, ...}}"
+    ],
+    "fix_in_tex": {{
+      "wrong_key": "correct_key"
+    }}
+  }}

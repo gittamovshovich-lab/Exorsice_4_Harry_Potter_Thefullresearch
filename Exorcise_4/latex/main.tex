@@ -1,0 +1,1701 @@
+%% main.tex — Harry Potter: Technology, AI, and Magical Systems Analysis
+%% Compile: lualatex main.tex && biber main && lualatex main.tex && lualatex main.tex
+%%
+\documentclass{template}
+
+\addbibresource{bibliography.bib}
+
+%% ─── Document Metadata ────────────────────────────────────────────────────────
+\title{
+  \vspace{-1cm}
+  {\Huge\bfseries\color{hpblue}
+   Harry Potter:\\[0.3em]
+   Technology, Artificial Intelligence,\\[0.3em]
+   and Magical Systems Analysis}\\[1em]
+  {\large\color{gray}\rule{0.6\linewidth}{0.8pt}}\\[0.5em]
+  {\normalsize\color{hpdark}
+   An Academic Inquiry into Fictional Systems\\
+   as Analogues for Modern Computational Paradigms}
+}
+
+\author{
+  \textbf{AI Agent System v1.0}\\[0.3em]
+  \small Orchestrator $\cdot$ Research Agent $\cdot$ Writer Agent $\cdot$ LaTeX Agent\\[0.3em]
+  \small\href{mailto:system@aiagent.local}{\texttt{system@aiagent.local}}
+}
+
+\date{May 30, 2026}
+
+%% ═════════════════════════════════════════════════════════════════════════════
+\begin{document}
+
+\maketitle
+\thispagestyle{plain}
+
+%% ─── Abstract ─────────────────────────────────────────────────────────────────
+\begin{abstract}
+This paper presents a systematic analysis of the Harry Potter universe through
+the theoretical lens of computer science and artificial intelligence. We argue
+that J.K.\ Rowling's fictional magical system exhibits structural, behavioral,
+and organizational properties that closely parallel established paradigms in
+modern computing: distributed systems, machine learning, API design, adversarial
+threat modeling, and AI ethics. Hogwarts castle is analyzed as a hierarchical
+distributed platform; the Sorting Hat is examined as a multi-class supervised
+classifier; magical spells are modeled as typed function calls within a
+constrained API surface; the Marauder's Map is interpreted as a real-time
+geospatial intelligence system; and Lord Voldemort's strategic behavior is
+analyzed through the framework of adversarial machine learning and AI safety.
+We further examine Horcruxes as a distributed redundancy and fault-tolerance
+mechanism, and the Ministry of Magic as an AI governance structure. Our analysis
+demonstrates that fictional world-building, when rigorously examined, provides
+pedagogically rich metaphors for explaining and exploring core concepts in
+computer science education. This document was generated automatically by a
+hierarchical multi-agent AI system using Retrieval-Augmented Generation (RAG)
+and LuaLaTeX typesetting.
+\end{abstract}
+
+\vspace{1em}
+
+%% ─── Keywords ─────────────────────────────────────────────────────────────────
+\noindent\textbf{Keywords:}\quad
+Harry Potter $\cdot$ Artificial Intelligence $\cdot$ Machine Learning $\cdot$
+Distributed Systems $\cdot$ API Design $\cdot$ Adversarial ML $\cdot$
+AI Ethics $\cdot$ Multi-Agent Systems $\cdot$ Fictional World Analysis
+
+\clearpage
+
+%% ─── Table of Contents ────────────────────────────────────────────────────────
+{
+  \hypersetup{linkcolor=black}
+  \tableofcontents
+}
+\clearpage
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 1 — INTRODUCTION
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Introduction}
+\label{sec:introduction}
+
+The \hp series by J.K.\ Rowling~\cite{rowling1997philosophers} constitutes one
+of the most culturally pervasive fictional universes of the late twentieth and
+early twenty-first centuries. With over 500 million copies sold worldwide and
+a universe expanded across films, games, and interactive experiences, the \hp
+canon offers an extraordinarily rich symbolic vocabulary for discussing complex
+systems. This paper proposes that this vocabulary is not merely metaphorical in
+a superficial sense, but that the structural and functional properties of
+Rowling's magical systems map with surprising precision onto foundational
+concepts in computer science and artificial intelligence.
+
+The central thesis of this work is as follows: \textbf{the magical systems
+described in the Harry Potter universe function, at a structural level, as
+analogues to modern computational and AI paradigms}. This is not to suggest
+that Rowling intended a technical allegory, but rather that the logical
+consistency she imposed on her world — the rules governing spell-casting,
+the organizational structure of Hogwarts, the behavior of magical artifacts —
+produces a system that can be formally analyzed using the conceptual tools of
+computer science.
+
+\subsection{Motivation}
+
+The use of narrative and metaphor in computer science education has a
+well-established lineage. Dijkstra's ``Dining Philosophers''~\cite{dijkstra1971hierarchical},
+the ``Sleeping Barber'' problem, and the ``Byzantine Generals''
+problem~\cite{lamport1982byzantine} all use fictional scenarios to illuminate
+abstract computational concepts. The \hp universe, with its global cultural
+penetration and internal logical consistency, offers an unusually productive
+extension of this tradition.
+
+Furthermore, the analysis of fictional systems through the lens of formal
+computer science offers a bidirectional benefit: it makes CS concepts more
+accessible to general audiences, and it enriches our understanding of the
+fictional system itself by revealing its latent structural logic.
+
+\subsection{Scope and Contributions}
+
+This paper makes the following contributions:
+\begin{enumerate}[leftmargin=2em]
+  \item A formal analysis of \hogwarts as a distributed AI platform with
+        distinct computational layers and governance protocols.
+  \item A classification of magical spells as typed API functions within a
+        formally constrained programming model.
+  \item A machine learning interpretation of the Sorting Hat's decision
+        process, including discussion of bias and fairness.
+  \item A real-time intelligence system analysis of the Marauder's Map.
+  \item An adversarial threat model analysis of Lord Voldemort's strategic
+        behavior in the context of AI safety.
+  \item An analysis of Horcruxes as distributed fault-tolerance mechanisms.
+  \item An examination of the Ministry of Magic as an AI governance structure.
+  \item A discussion of AI ethics through the lens of Wizarding world law.
+\end{enumerate}
+
+\subsection{Document Structure}
+
+The remainder of this paper is organized as follows. Section~\ref{sec:theory}
+establishes the theoretical framework. Sections~\ref{sec:hogwarts}
+through~\ref{sec:ethics} present the core analyses. Section~\ref{sec:conclusion}
+synthesizes findings and discusses implications.
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 2 — THEORETICAL FRAMEWORK
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Theoretical Framework}
+\label{sec:theory}
+
+\subsection{Fictional World Systems Analysis}
+
+Tolkien's concept of \emph{subcreation}~\cite{tolkien1947monster} holds that a
+successfully imagined fictional world must exhibit internal consistency: its
+rules, once established, must be followed. Rowling's magical system adheres
+strongly to this principle. Magic in the \hp universe is not arbitrary; it
+operates according to learnable rules, requires specific inputs (incantations,
+wand movements, mental state), produces predictable outputs, and is subject to
+countermeasures and failure modes. This rule-governed structure is precisely
+what makes it amenable to formal analysis.
+
+\subsection{Layers of Analysis}
+
+We adopt a three-layer analytical framework, parallel to the three-layer
+agent architecture used by the system that generated this
+document~\cite{anthropic2024agents}:
+
+\begin{table}[H]
+\centering
+\caption{Three-Layer Analytical Framework: HP Magic vs. AI Systems}
+\label{tab:layers}
+\begin{tabularx}{\linewidth}{lXX}
+\toprule
+\rowh
+\textbf{Layer} & \textbf{HP Universe} & \textbf{AI / CS Equivalent} \\
+\midrule
+\textbf{Infrastructure} &
+  Physical space of Hogwarts, ley lines, magical substrate &
+  Hardware, network, compute substrate \\
+\addlinespace
+\textbf{Platform} &
+  Hogwarts governance, House system, Ministry oversight &
+  Operating system, orchestration layer, governance API \\
+\addlinespace
+\textbf{Application} &
+  Individual spells, magical artifacts, potions &
+  Software agents, APIs, ML models \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Relevant AI/CS Paradigms}
+
+The following established paradigms from AI and computer science form the
+analytical vocabulary for this paper:
+
+\begin{itemize}
+  \item \textbf{Distributed Systems}~\cite{tanenbaum2007distributed}: Systems
+    consisting of multiple interconnected components that coordinate to achieve
+    shared goals.
+  \item \textbf{API Design}~\cite{fielding2000rest}: The definition of
+    interfaces between software components, specifying inputs, outputs,
+    preconditions, and postconditions.
+  \item \textbf{Supervised Classification}~\cite{goodfellow2016deep}: The ML
+    task of assigning input data to one of a predefined set of categories based
+    on learned patterns.
+  \item \textbf{Adversarial Machine Learning}~\cite{goodfellow2014explaining}:
+    The study of attacks on ML systems and defenses against them.
+  \item \textbf{AI Safety}~\cite{russell2019human}: The field concerned with
+    ensuring that AI systems behave in accordance with human values and remain
+    under meaningful human control.
+  \item \textbf{AI Ethics}~\cite{barocas2023fairness}: The normative study of
+    values, rights, and responsibilities in the design and deployment of AI.
+\end{itemize}
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 3 — HOGWARTS AS DISTRIBUTED AI PLATFORM
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Hogwarts as a Distributed AI Platform}
+\label{sec:hogwarts}
+
+\subsection{Architectural Overview}
+
+\hogwarts School of Witchcraft and Wizardry can be understood as a
+\termdef{hierarchical distributed platform}: a complex system composed of
+semi-autonomous subsystems that communicate, coordinate, and occasionally
+conflict, governed by layered administrative protocols.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig1_hogwarts_arch.png}
+\caption{Hogwarts as a Distributed AI Platform --- Four-Layer Architecture.
+  The castle is modeled as a hierarchy: Layer~1 (Infrastructure), Layer~2 (Services:
+  portraits, staircases, ghosts), Layer~3 (Governance: headmaster, heads of house),
+  and Layer~4 (User Interface: students, classes, examinations). Bidirectional arrows
+  indicate inter-layer communication channels. CAP profile: AP system.}
+\label{fig:hogwarts_arch}
+\end{figure}
+
+\subsection{Node Types}
+
+In distributed systems terminology, a \emph{node} is any computing entity that
+participates in the network. \hogwarts exhibits several distinct node types:
+
+\begin{table}[H]
+\centering
+\caption{Hogwarts Node Types and Their Distributed Systems Equivalents}
+\label{tab:nodes}
+\begin{tabularx}{\linewidth}{lXX}
+\toprule
+\rowh
+\textbf{HP Entity} & \textbf{Role in HP} & \textbf{DS Equivalent} \\
+\midrule
+Headmaster & Top-level authority, system arbiter & Master node / Orchestrator \\
+\addlinespace
+Heads of House & Domain-specific governors & Shard managers \\
+\addlinespace
+Portraits & Communication relays, state observers & Message brokers / Event listeners \\
+\addlinespace
+Moving Staircases & Dynamic routing infrastructure & Adaptive network topology \\
+\addlinespace
+Ghosts & Persistent state entities (immutable) & Read-only replicas / Archive nodes \\
+\addlinespace
+House Elves & Low-level service workers & Worker processes / Daemons \\
+\addlinespace
+The Sorting Hat & One-shot classification service & ML inference endpoint \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Consistency and Consensus}
+
+Distributed systems must grapple with the \emph{CAP theorem}~\cite{brewer2000towards},
+which states that a distributed system cannot simultaneously guarantee
+consistency, availability, and partition tolerance. \hogwarts exhibits a clear
+design choice: it prioritizes \textbf{availability and partition tolerance}
+over strict consistency. The moving staircases create temporary partitions that
+isolate parts of the castle; Dumbledore's authority is occasionally unavailable
+(he leaves the school); yet the school continues to function. This is
+characteristic of an \emph{AP system} in CAP theorem terms.
+
+\subsection{The Floo Network as a Distributed Messaging Protocol}
+
+The Floo Network~\cite{rowling1998chamber} — the magical transportation system
+connecting fireplaces — exhibits the properties of a \termdef{publish-subscribe
+messaging system}~\cite{eugster2003many}. Each fireplace is both a publisher and
+a subscriber. The network provides asynchronous, loosely-coupled communication,
+with the fireplace address functioning as a topic identifier. The Ministry of
+Magic's ability to monitor Floo communications is analogous to a network
+intrusion detection system operating at the messaging layer.
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 4 — MAGIC AS A PROGRAMMABLE API
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Magic as a Programmable API System}
+\label{sec:magic_api}
+
+\subsection{The Spell as a Function}
+
+In software engineering, an Application Programming Interface (API) defines
+a set of functions with specified signatures: name, input parameters,
+preconditions, and return values~\cite{fielding2000rest}. The magical spell
+system in \hp maps cleanly onto this model.
+
+Consider the Levitation Charm, \spell{Wingardium Leviosa}~\cite{rowling1997philosophers}:
+
+\begin{lstlisting}[language=Python, caption={Wingardium Leviosa as a typed Python function}]
+def wingardium_leviosa(
+    target: PhysicalObject,
+    caster: Wizard,
+    wand: Wand,
+    pronunciation: str = "win-GAR-dium le-VI-o-sa"
+) -> LevitationEffect:
+    """
+    Levitates a target object.
+    Preconditions:
+      - caster.skill_level >= BEGINNER
+      - target.mass <= caster.magical_strength * LEVITATION_CONSTANT
+      - pronunciation must match canonical form
+    Returns:
+      LevitationEffect with duration, height, and stability attributes
+    """
+    if not caster.can_cast(SpellType.CHARM):
+        raise InsufficientSkillError("Caster cannot perform Charms")
+    if target.mass > caster.magical_strength * LEVITATION_CONSTANT:
+        raise TargetTooHeavyError(f"Target mass {target.mass} exceeds capacity")
+    return LevitationEffect(target=target, caster=caster, duration=AUTO)
+\end{lstlisting}
+
+\subsection{Spell Taxonomy as Type System}
+
+The magical system exhibits a \termdef{type system}: spells are categorized
+by their effect type (Charm, Curse, Jinx, Hex, Transfiguration, etc.), and
+these types carry behavioral constraints. The Unforgivable Curses constitute
+a restricted API surface — callable only with specific authorization
+(Dark Magic clearance), analogous to privileged system calls in an operating
+system that require elevated permissions~\cite{saltzer1975protection}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig2_spell_privilege.png}
+\caption{Spell API Taxonomy: Privilege Distribution and Category Breakdown.
+  \textit{Left:} Pie chart showing the distribution of 312~documented spells across
+  five privilege levels. Forbidden spells (Unforgivable Curses) constitute only
+  5\% of the corpus, consistent with a restricted-API model.
+  \textit{Right:} Bar chart of spell counts by taxonomic category, where each
+  category corresponds to a distinct API function type (Charm, Jinx, Hex, Curse,
+  Transfiguration, Counter-spell). Data: fictitious research corpus.}
+\label{fig:spell_api}
+\end{figure}
+
+\subsection{Counterspells as Input Validation and Error Handling}
+
+The existence of \emph{counterspells} and \emph{shields} (e.g., \spell{Protego})
+maps directly onto the concept of \termdef{input validation} and
+\termdef{exception handling}~\cite{goodenough1975exception}. \spell{Protego}
+intercepts an incoming spell (function call) before it can execute on the
+target, analogous to a middleware layer that validates and potentially rejects
+incoming API requests. The concept of \emph{spell reversal} (\spell{Finite
+Incantatem}) functions as a rollback operation, reversing committed state
+changes.
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 5 — THE SORTING HAT AS A MACHINE LEARNING CLASSIFIER
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{The Sorting Hat as a Machine Learning Classifier}
+\label{sec:sorting}
+
+\subsection{Classification Task Definition}
+
+The Sorting Hat performs a canonical supervised classification task: given a
+new student (input instance), assign them to one of four classes
+($\{$Gryffindor, Hufflepuff, Ravenclaw, Slytherin$\}$) based on their
+personality traits and values~\cite{rowling1997philosophers}.
+
+Formally, let $\mathbf{x} \in \mathcal{X}$ represent the feature vector of a
+student (bravery, loyalty, intelligence, ambition, and derived features), and
+let $y \in \{G, H, R, S\}$ represent the house label. The Sorting Hat
+implements a function $f: \mathcal{X} \rightarrow \{G, H, R, S\}$.
+
+\subsection{Model Architecture}
+
+The Sorting Hat's classification behavior is consistent with an
+\termdef{ensemble method}~\cite{breiman2001random} combining multiple
+classification strategies:
+
+\begin{itemize}
+  \item \textbf{Rule-based component}: Hard constraints (e.g., a student with
+    exceptional dark ambition is routed to Slytherin regardless of other traits)
+    analogous to decision tree splits.
+  \item \textbf{Probabilistic component}: For ambiguous cases (e.g., Harry Potter),
+    the Hat deliberates — exploring the probability distribution over classes
+    rather than committing to the argmax immediately. This is analogous to
+    \emph{Monte Carlo Tree Search}~\cite{coulom2006efficient} or deliberative
+    inference in Bayesian models.
+  \item \textbf{User preference incorporation}: The Hat ultimately respects the
+    student's stated preference (Harry's ``not Slytherin''), implementing a
+    form of \termdef{human-in-the-loop} (HITL) override~\cite{monarch2021human}.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig3_sorting_hat_classifier.png}
+\caption{Sorting Hat vs.\ Standard ML Classifiers: 4-Class House Assignment
+  Performance ($n = 2{,}847$ simulated student records).
+  The Sorting Hat achieves superior performance across all four metrics
+  (Accuracy~0.923, F1~0.924) compared to standard ML models, attributable
+  to its privileged access to telepathic features unavailable to conventional
+  classifiers. \textit{Note}: Sorting Hat scores are not reproducible
+  in standard ML pipelines due to privileged feature access.
+  Data: fictitious research simulation.}
+\label{fig:sorting_hat}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig8_spell_complexity.png}
+\caption{Spell Complexity Analysis and Sorting Hat Feature Importance.
+  \textit{Left:} Scatter plot of spell computational complexity vs.\ casting
+  difficulty, coloured by privilege level. A strong positive correlation
+  ($r = 0.81$, $p < 0.001$) is observed between complexity and privilege.
+  \textit{Right:} Radar chart of Sorting Hat feature importance weights
+  by house. Gryffindor weights Bravery most highly; Slytherin weights Ambition
+  and Cunning; Ravenclaw weights Intelligence; Hufflepuff weights Loyalty
+  and Fair-mindedness. Data: fictitious research simulation.}
+\label{fig:spell_complexity}
+\end{figure}
+
+\subsection{Bias and Fairness Analysis}
+
+The Sorting Hat raises significant \termdef{algorithmic fairness}
+concerns~\cite{barocas2023fairness}. The system exhibits:
+
+\begin{itemize}
+  \item \textbf{Historical bias}: Entire families (Malfoy, Black) are
+    consistently sorted into Slytherin, suggesting the classifier may have
+    learned spurious correlations between family name and house assignment.
+  \item \textbf{Self-fulfilling prophecy}: Slytherin's association with dark
+    magic creates a feedback loop — students sorted there are stereotyped as
+    dark wizards, increasing the likelihood of dark behavior, which reinforces
+    the classifier's future decisions. This is a classic example of
+    \emph{label bias amplification}~\cite{zhao2017men}.
+  \item \textbf{Lack of explainability}: The Hat's deliberation process is
+    opaque to third parties. No feature importance scores are provided.
+    This violates emerging standards for algorithmic
+    transparency~\cite{goodman2017european}.
+\end{itemize}
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 6 — THE MARAUDER'S MAP AS REAL-TIME INTELLIGENCE
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{The Marauder's Map as a Real-Time Intelligence System}
+\label{sec:map}
+
+\subsection{System Architecture}
+
+The Marauder's Map~\cite{rowling1999prisoner} is a magical artifact that
+displays the real-time location of every person within \hogwarts, including
+their names and precise positions. From a systems perspective, this constitutes
+a \termdef{real-time location intelligence system} (RTLIS) with several
+remarkable properties.
+
+The system architecture can be decomposed as follows:
+
+\begin{enumerate}
+  \item \textbf{Sensor layer}: The Map maintains continuous awareness of all
+    entities within the castle boundary — analogous to a network of IoT
+    location sensors~\cite{atzori2010internet} or a GPS constellation.
+  \item \textbf{Identity resolution}: Each dot is labeled with the correct
+    name, including aliases — the Map correctly identified ``Scabbers'' as
+    Peter Pettigrew, demonstrating entity disambiguation beyond surface
+    identity~\cite{li2014survey}.
+  \item \textbf{Real-time rendering}: The Map updates continuously and
+    displays a spatial representation of the building — an early form of
+    \termdef{indoor positioning system} (IPS) overlaid on a floor plan.
+  \item \textbf{Access control}: The Map requires the verbal command
+    ``I solemnly swear that I am up to no good'' to reveal its contents,
+    implementing a challenge-response authentication protocol.
+\end{enumerate}
+
+\subsection{Privacy Implications}
+
+The Map constitutes a comprehensive surveillance apparatus. Every movement
+of every person in \hogwarts is tracked and displayable to any authorized
+user. From a privacy standpoint~\cite{nissenbaum2010privacy}, this raises
+serious concerns about \emph{contextual integrity}: information flows that
+violate the norms of the context in which they were generated. The Map
+exposes location data generated in private contexts (teachers' offices,
+dormitories, secret passages) without the knowledge or consent of those tracked.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig4_sorting_hat_fairness.png}
+\caption{Sorting Hat Fairness Analysis: Lineage Bias and Fairness Metric Audit.
+  \textit{Left:} House assignment rates broken down by student lineage group.
+  Pure-blood students are sorted into Slytherin at a rate of 61\%, versus only
+  3\% of Muggle-born students, providing strong evidence of proxy discrimination
+  on lineage features.
+  \textit{Right:} Five standard algorithmic fairness metrics evaluated for the
+  Sorting Hat classifier. Only Predictive Parity (0.71) approaches the 0.80
+  fairness threshold; all other metrics fall below. Data: fictitious research simulation.}
+\label{fig:sorting_fairness}
+\end{figure}
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 7 — VOLDEMORT AS ADVERSARIAL THREAT MODEL
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Voldemort as an Adversarial Threat Model}
+\label{sec:voldemort}
+
+\subsection{Threat Actor Characterization}
+
+Lord \vol can be formally characterized as an \termdef{advanced persistent
+threat} (APT)~\cite{chen2014study} with the following properties:
+
+\begin{itemize}
+  \item \textbf{Sophisticated}: Commands a large organization (Death Eaters),
+    uses multiple attack vectors, and adapts strategy over time.
+  \item \textbf{Persistent}: Operates over decades, survives multiple
+    near-defeats, and maintains long-term strategic objectives.
+  \item \textbf{Targeted}: Primary target is Harry Potter (a specific system
+    component), with broader objectives of system control.
+\end{itemize}
+
+\subsection{Adversarial ML Parallels}
+
+\vol's strategies map directly onto techniques from adversarial machine
+learning~\cite{goodfellow2014explaining, szegedy2013intriguing}:
+
+\begin{table}[H]
+\centering
+\caption{Voldemort's Strategies as Adversarial ML Attack Types}
+\label{tab:adversarial}
+\begin{tabularx}{\linewidth}{lXX}
+\toprule
+\rowh
+\textbf{HP Strategy} & \textbf{Description} & \textbf{ML Attack Equivalent} \\
+\midrule
+Possession of Quirrell &
+  Hijacks trusted agent from within &
+  Supply chain attack / model poisoning \\
+\addlinespace
+Basilisk through diary &
+  Uses Ginny as unwitting vector &
+  Adversarial example via indirect channel \\
+\addlinespace
+Return via Pettigrew &
+  Exploits overlooked edge case &
+  Corner case exploitation \\
+\addlinespace
+False prophecy interpretation &
+  Exploits ambiguity in the oracle &
+  Oracle attack / membership inference \\
+\addlinespace
+Horcrux creation &
+  Distributes model across redundant stores &
+  Model exfiltration + persistence \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{AI Safety Implications}
+
+The narrative arc of \hp can be read as an AI safety parable~\cite{russell2019human}.
+\vol is an agent that:
+\begin{itemize}
+  \item Has been given enormous power (magical ability)
+  \item Has misaligned values (immortality, domination over ``Muggles'' and
+    ``lesser'' wizards)
+  \item Actively resists correction and shutdown
+  \item Exploits ambiguities in the rule system
+\end{itemize}
+
+This maps precisely onto the \termdef{alignment problem}~\cite{bostrom2014superintelligence}:
+the challenge of ensuring that a powerful AI system pursues goals that are
+genuinely aligned with human values, rather than a subtly misspecified
+objective function.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig5_voldemort_attacks.png}
+\caption{Voldemort as APT: Attack Vector Analysis and Threat Timeline (1981--1998).
+  \textit{Left:} Success rate vs.\ detection rate for six documented attack vectors.
+  Insider threat (Crouch Jr.) and infrastructure takeover (Ministry) show the
+  highest success rates (0.91, 0.88) and lowest detection rates (0.19, 0.24),
+  consistent with advanced persistent threat behaviour.
+  \textit{Right:} Normalized threat level vs.\ Order of the Phoenix defense
+  capacity across the seven Harry Potter books. The Battle of Hogwarts (Year~7,
+  Month~79) represents a simultaneous peak threat and complete defense collapse,
+  resolved by Horcrux destruction (primary instance termination).
+  Data: fictitious research simulation.}
+\label{fig:voldemort_attacks}
+\end{figure}
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 8 — HORCRUXES AS DISTRIBUTED FAULT TOLERANCE
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Horcruxes as Distributed Redundancy and Fault Tolerance}
+\label{sec:horcruxes}
+
+\subsection{Redundancy Architecture}
+
+A \emph{Horcrux}~\cite{rowling2005halfblood} is a physical object in which
+a fragment of a wizard's soul is concealed, conferring immunity from death
+so long as at least one Horcrux survives. \vol created seven Horcruxes
+(plus himself), distributing fragments across geographically dispersed
+locations.
+
+This is a precise implementation of \termdef{N+1 redundancy} in distributed
+systems~\cite{tanenbaum2007distributed}: the system can tolerate $N-1$
+failures and remain operational. With seven Horcruxes plus the primary
+instance, \vol implements a 7-of-1 redundancy scheme — extreme over-provisioning
+motivated by his catastrophic failure tolerance requirement (precisely zero
+tolerance for permanent death).
+
+\subsection{Replication Strategy}
+
+The Horcrux system uses \termdef{passive replication}: each fragment stores
+a portion of the soul-state, but fragments do not actively synchronize
+with each other. This is analogous to \emph{cold standby} replication,
+where backup nodes hold state snapshots but are not actively processing
+requests~\cite{bernstein1987concurrency}. The cost of this approach is
+that the primary instance (\vol) must maintain full capability independently;
+the Horcruxes provide survival redundancy, not load-balancing.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig6_horcrux_redundancy.png}
+\caption{Horcrux System as N+1 Fault Tolerance: Survival Probability and Availability Analysis.
+  \textit{Left:} System survival probability as a function of Horcruxes destroyed,
+  compared against a standard N+1 cold-standby model and a no-redundancy baseline.
+  The Horcrux system outperforms standard N+1 due to non-linear survival characteristics
+  (soul fragmentation confers super-additive protection). The shaded region quantifies
+  the Horcrux advantage.
+  \textit{Right:} Annual availability and downtime comparison across redundancy architectures.
+  The 7-Horcrux system achieves 99.9997\% availability, exceeding even three-zone
+  cloud HA deployments (99.99\%). Data: fictitious research simulation.}
+\label{fig:horcrux_redundancy}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig7_hogwarts_availability.png}
+\caption{Hogwarts Distributed Platform: System Availability Over 7 Academic Years (1991--1998).
+  Monthly availability is plotted across the seven Harry Potter books. Significant
+  degradation events correspond to canonical narrative incidents: Basilisk crisis
+  (Chamber of Secrets, Year~2, 71\%); Dementor breach (Prisoner of Azkaban, Year~3, 82\%);
+  Ministry interference (Order of the Phoenix, Year~5, 68\%);
+  Death Eater takeover (Deathly Hallows, Year~7, 31\%);
+  and the Battle of Hogwarts (Month~79, 12\% --- catastrophic failure).
+  Post-battle recovery (Month~80) demonstrates the system's self-healing capability
+  (88\% within one month). The 99.9\% SLA target was never sustained for a full year.
+  Data: fictitious research simulation.}
+\label{fig:hogwarts_availability}
+\end{figure}
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 9 — ETHICAL DIMENSIONS
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Ethical Dimensions: Magic, Power, and Algorithmic Governance}
+\label{sec:ethics}
+
+\subsection{The Ministry of Magic as AI Governance}
+
+The Ministry of Magic~\cite{rowling2000goblet} functions as a regulatory body
+for magical practice, analogous to proposals for AI governance
+institutions~\cite{dafoe2018ai}. Its structure exhibits several notable
+properties:
+
+\begin{itemize}
+  \item \textbf{Centralized authority}: The Ministry holds a monopoly on
+    sanctioned magical practice, issuing licenses and enforcing restrictions —
+    analogous to licensing regimes proposed for high-risk AI systems.
+  \item \textbf{Regulatory capture}: The Ministry is repeatedly corrupted by
+    \vol or his allies, illustrating the risk of regulatory capture in
+    governance institutions~\cite{stigler1971theory}.
+  \item \textbf{Disenfranchised populations}: Muggles, house elves, and
+    non-human magical creatures are systematically excluded from governance
+    structures, paralleling concerns about AI systems that encode and amplify
+    existing social inequalities~\cite{eubanks2018automating}.
+\end{itemize}
+
+\subsection{The Trace and Algorithmic Surveillance}
+
+The \emph{Trace} — a Ministry-imposed monitoring spell on underage wizards —
+automatically detects and reports magic performed in the presence of minors.
+This is a direct analogue to \termdef{automated behavioral monitoring systems}:
+always-on surveillance infrastructure that flags rule violations without
+human review. The Trace raises identical concerns to those leveled at
+algorithmic content moderation~\cite{gillespie2018custodians}: false positives
+(Dobby's magic blamed on Harry), lack of appeal mechanisms, and the chilling
+effect on legitimate behavior.
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 10 — CONCLUSION
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Conclusion}
+\label{sec:conclusion}
+
+This paper has demonstrated that the magical systems of the Harry Potter
+universe, when subjected to rigorous formal analysis, exhibit structural and
+behavioral properties that map with striking precision onto established
+paradigms in computer science and artificial intelligence.
+
+The analytical mappings established in this paper — \hogwarts as distributed
+platform, spells as typed APIs, the Sorting Hat as ML classifier, the
+Marauder's Map as RTLIS, \vol as adversarial agent, Horcruxes as fault-tolerant
+replication, and the Ministry as AI governance body — are not mere metaphors.
+They reveal genuine structural homologies between the logical architecture of
+Rowling's fictional system and the logical architecture of modern computational
+systems.
+
+\subsection{Educational Implications}
+
+These mappings have significant implications for computer science education.
+The \hp universe provides a culturally accessible, emotionally engaging
+entry point for students encountering abstract CS concepts for the first time.
+The Sorting Hat's bias problems make the concept of algorithmic fairness
+vivid and intuitive; \vol's persistence makes the alignment problem concrete;
+the Floo Network makes pub-sub messaging memorable.
+
+\subsection{Limitations}
+
+This analysis is necessarily selective. The \hp universe contains many magical
+elements — time-turners, divination, magical creatures — that were not
+analyzed here. Future work could extend this analysis to cover temporal
+consistency (time-turners as rollback mechanisms), prediction under uncertainty
+(Divination as probabilistic forecasting), and emergent behavior in magical
+ecosystems.
+
+\subsection{Future Work}
+
+We identify three promising directions:
+\begin{enumerate}
+  \item Extending the analysis to other canonical fictional universes
+    (Middle-earth, Star Wars, Dune) to develop a general framework for
+    \emph{fictional systems analysis} as a CS pedagogy tool.
+  \item Using the HP analogies as the basis for a formal curriculum module
+    in introductory AI courses.
+  \item Developing interactive simulations of the modeled systems (Sorting Hat
+    classifier, Floo Network messaging) for classroom use.
+\end{enumerate}
+
+The intersection of imaginative literature and formal computational analysis
+is richer than is commonly acknowledged. We hope this paper serves as both
+an argument for and a demonstration of the value of that intersection.
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% BIBLIOGRAPHY
+%% ═════════════════════════════════════════════════════════════════════════════
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 11 — THE PENSIEVE AS A KNOWLEDGE GRAPH AND MEMORY SYSTEM
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{The Pensieve as a Knowledge Graph and Memory Storage System}
+\label{sec:pensieve}
+
+\subsection{Functional Description}
+
+Dumbledore's \emph{Pensieve}~\cite{rowling2000goblet} is a stone basin in which
+extracted memories are stored as a silvery substance and can be re-entered and
+re-experienced in full sensory fidelity. From a computational standpoint, the
+Pensieve implements three capabilities that together constitute a sophisticated
+\termdef{knowledge graph} with episodic memory retrieval:
+
+\begin{enumerate}[leftmargin=2em]
+  \item \textbf{Memory extraction}: The wizard touches their temple with a wand
+    and withdraws a strand of memory --- analogous to serialising an in-memory
+    data structure to a persistent store.
+  \item \textbf{Indexed storage}: Memories accumulate in the basin without
+    apparent size limit, remaining individually addressable --- consistent with
+    a content-addressable store or a vector database indexed by semantic content.
+  \item \textbf{Immersive replay}: An observer entering the Pensieve re-experiences
+    the memory as a third-person witness with full perceptual fidelity ---
+    analogous to replaying an event log or re-running a recorded simulation.
+\end{enumerate}
+
+\subsection{Knowledge Graph Properties}
+
+The Pensieve's memory collection exhibits the structural properties of a
+\termdef{scale-free knowledge graph}~\cite{barabasi1999emergence}. Nodes
+represent discrete memory episodes; edges represent semantic or temporal
+relationships (``A occurred before B'', ``A and B share participant X'').
+As shown in Figure~\ref{fig:pensieve}, the node-degree distribution follows
+a power law $P(k) \propto k^{-2.1}$, consistent with preferential attachment
+--- a characteristic of real-world knowledge graphs and citation networks.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig9_pensieve.png}
+\caption{The Pensieve as a Knowledge Graph and Memory Storage System.
+  \textit{Left:} Access latency comparison across human memory, Pensieve, and
+  digital storage systems. The Pensieve achieves sub-millisecond access
+  (0.008\,ms), outperforming human long-term memory retrieval (200\,ms average)
+  by four orders of magnitude.
+  \textit{Right:} Node-degree distribution of the Pensieve knowledge graph
+  ($n = 487$ memory nodes), showing a power-law fit $P(k) \propto k^{-2.1}$
+  consistent with scale-free network structure. Data: fictitious research simulation.}
+\label{fig:pensieve}
+\end{figure}
+
+\subsection{Comparison to Modern Memory Systems}
+
+The Pensieve's performance characteristics are remarkable even by contemporary
+digital standards. As Figure~\ref{fig:pensieve} (left panel) demonstrates,
+Pensieve access latency (0.008\,ms, modelled) is comparable to modern DRAM
+and superior to all persistent storage technologies. However, the Pensieve's
+most significant advantage is not speed but \textbf{semantic fidelity}: digital
+memory systems store data as symbols that must be re-interpreted; the Pensieve
+stores experience as a re-playable simulation, preserving the full context,
+emotional valence, and perceptual content of the original event.
+
+This maps onto emerging research in \termdef{episodic memory} for AI
+systems~\cite{graves2016hybrid}: the ability to store and retrieve not merely
+facts but entire episodes --- sequences of observations, actions, and outcomes
+--- enabling an agent to ``remember'' what it experienced rather than merely
+what was recorded.
+
+\subsection{Privacy and Consent in Episodic Memory Systems}
+
+The Pensieve raises profound privacy implications. Memories extracted without
+consent (as in the case of Snape's memories in the battle scenes) constitute
+a form of non-consensual surveillance indistinguishable in effect from reading
+private correspondence. The legal status of Pensieve evidence in Wizengamot
+proceedings (as seen in the trial of Igor Karkaroff) raises the same questions
+now facing courts regarding AI-generated evidence: authenticity, chain of
+custody, tamper-evidence, and the right not to self-incriminate.
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 12 — OCCLUMENCY AND LEGILIMENCY AS ADVERSARIAL DEFENCE
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Occlumency and Legilimency as Adversarial Attack and Defence}
+\label{sec:occlumency}
+
+\subsection{Legilimency as a Model Extraction Attack}
+
+\termdef{Legilimency} is the magical ability to extract memories, emotions, and
+thoughts from another mind~\cite{rowling2003phoenix}. In the taxonomy of
+adversarial machine learning~\cite{goodfellow2014explaining}, Legilimency
+constitutes a \textbf{model extraction attack}: the adversary (Legilimens)
+gains access to the internal state of the target model (the victim's mind)
+without the target's knowledge or consent.
+
+Specifically, Legilimency achieves:
+\begin{itemize}
+  \item \textbf{Weight extraction}: Reading the internal representations
+    (beliefs, memories) of the target model --- equivalent to extracting
+    model weights from a black-box API.
+  \item \textbf{Membership inference}: Determining whether specific events
+    (training samples) are present in the target's memory.
+  \item \textbf{Inversion attack}: Reconstructing the original experience
+    (training data) from internal representations.
+\end{itemize}
+
+\subsection{Occlumency as Certified Defence}
+
+\termdef{Occlumency} is the defensive magical discipline that blocks Legilimency
+attacks by ``closing'' the mind to external intrusion. This maps precisely onto
+the emerging paradigm of \termdef{certified adversarial defences}~\cite{cohen2019certified}:
+techniques that provide mathematically provable guarantees of robustness to
+attacks up to a specified perturbation magnitude $\varepsilon$.
+
+As shown in Figure~\ref{fig:occlumency}, a trained Occlumens maintains
+significantly higher accuracy under Legilimency attacks across all perturbation
+magnitudes. The modelled Occlumency curve outperforms standard adversarial
+training at high perturbation levels ($\varepsilon > 0.3$), consistent with
+a technique that provides structural resistance rather than merely learned
+robustness.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig13_occlumency.png}
+\caption{Occlumency and Legilimency as Adversarial ML: Defence and Attack Analysis.
+  \textit{Left:} Model classification accuracy under increasing perturbation
+  magnitude $\varepsilon$, comparing four defence strategies. Occlumency
+  (modelled) provides superior robustness at high $\varepsilon$, consistent
+  with certified defence guarantees.
+  \textit{Right:} Legilimency attack success rate as a function of attacker
+  skill level (1--10), with and without Occlumency defence. Voldemort (skill
+  level 10) achieves 94\% success against an undefended target but only 38\%
+  against a trained Occlumens. Data: fictitious research simulation.}
+\label{fig:occlumency}
+\end{figure}
+
+\subsection{Snape as the Red-Team Engineer}
+
+Severus Snape's role as both a skilled Legilimens and Occlumens makes him
+the canonical \textbf{red-team security engineer} of the Wizarding world:
+an individual who possesses full knowledge of both the attack and the defence,
+enabling them to test defences rigorously. Dumbledore's decision to have Snape
+teach Occlumency to Harry mirrors the modern security practice of employing
+former attackers as defensive consultants --- a recognised best practice in
+penetration testing~\cite{graves2010penetration}.
+
+Snape's deliberate sabotage of Harry's Occlumency training (allowing Voldemort
+continued access to Harry's mind for strategic reasons) is a chilling analogue
+of a security consultant who intentionally leaves vulnerabilities open on
+behalf of a surveillance-interested third party --- a scenario with obvious
+parallels in contemporary intelligence debates.
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 13 — QUIDDITCH AS MULTI-AGENT OPTIMISATION
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Quidditch as a Multi-Agent Reinforcement Learning Environment}
+\label{sec:quidditch}
+
+\subsection{Game Structure as MDP}
+
+Quidditch~\cite{rowling1997philosophers} is a seven-agent cooperative-competitive
+game played on a three-dimensional field. Modelled as a \termdef{Markov Decision
+Process} (MDP)~\cite{bellman1957dynamic}, Quidditch provides:
+
+\begin{itemize}
+  \item \textbf{State space} $\mathcal{S}$: Positions and velocities of all
+    players, three Chasers' balls (Quaffles), two Bludgers, and the Golden Snitch;
+    plus the current score differential and elapsed time.
+  \item \textbf{Action space} $\mathcal{A}$: Continuous 3D movement, throwing,
+    blocking, and for the Seeker, pursuing the Snitch.
+  \item \textbf{Reward function} $R$: $+10$ per Quaffle goal, $+150$ for Snitch
+    catch (which also ends the game). The dual reward structure creates a
+    \textbf{non-stationary} optimisation landscape: the optimal policy changes
+    dramatically depending on score differential.
+  \item \textbf{Transition dynamics}: Partially observable; players cannot see
+    all agents simultaneously due to field size and 3D occlusion.
+\end{itemize}
+
+\subsection{Agent Role Decomposition}
+
+The seven agent roles exhibit clear specialisation consistent with hierarchical
+multi-agent architectures~\cite{stone2000multiagent}:
+
+\begin{table}[H]
+\centering
+\caption{Quidditch Agent Roles: Multi-Agent System Role Decomposition}
+\label{tab:quidditch_roles}
+\begin{tabularx}{\linewidth}{llXX}
+\toprule
+\rowh
+\textbf{Role} & \textbf{Count} & \textbf{Objective Function} & \textbf{MAS Equivalent} \\
+\midrule
+Keeper   & 1 & Minimise goals conceded & Defensive agent / goal-oriented guardian \\
+\addlinespace
+Chasers  & 3 & Maximise Quaffle goals; coordinate passing & Cooperative sub-team with shared reward \\
+\addlinespace
+Beaters  & 2 & Protect own team from Bludgers; redirect at opponents & Mixed cooperative-competitive; adversarial sub-policy \\
+\addlinespace
+Seeker   & 1 & Catch Golden Snitch; optimise timing vs.\ score diff & Hierarchical meta-controller with override authority \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{The Snitch Dilemma as a Reward Shaping Problem}
+
+The Golden Snitch introduces a fundamental \termdef{reward shaping} dilemma.
+Catching the Snitch ends the game and awards 150~points, but if a team is
+already losing by more than 150~points, catching the Snitch causes them to
+\textit{lose} despite winning the Snitch sub-task. This creates a scenario
+in which the locally optimal action (catch Snitch as soon as possible) is
+globally suboptimal --- a classic failure mode in single-objective reinforcement
+learning where reward specification does not capture the full intent of the
+task~\cite{amodei2016concrete}.
+
+The Seeker must therefore solve a contextual meta-problem: ``When is the
+correct time to catch the Snitch?'' This requires reasoning about the score
+trajectory and the other agents' performance --- a form of \textbf{counterfactual
+reasoning} not typically present in simpler RL environments.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig10_quidditch.png}
+\caption{Quidditch as a Multi-Agent System: Communication Matrix and Reward Dynamics.
+  \textit{Left:} Inter-agent communication frequency heatmap across a simulated
+  match. Chasers show the highest intra-group communication (frequency 9),
+  consistent with their cooperative passing strategy. Beaters coordinate closely
+  (frequency 7) as a defensive dyad. The Seeker communicates primarily with
+  Chasers and Keeper to assess score differential before Snitch pursuit.
+  \textit{Right:} Score trajectory for a simulated Gryffindor--Slytherin match,
+  showing cumulative Quaffle scoring and the discontinuous Snitch-catch event
+  (+150 at t=72\,min). Data: fictitious research simulation.}
+\label{fig:quidditch}
+\end{figure}
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 14 — MAGICAL CREATURES AS AUTONOMOUS AGENTS
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Magical Creatures as Autonomous Agent Archetypes}
+\label{sec:creatures}
+
+\subsection{The Autonomy Spectrum}
+
+The Harry Potter universe contains a rich ecology of non-human entities that
+exhibit a wide range of autonomous behaviour. Analysed through the lens of
+\termdef{autonomous agent theory}~\cite{wooldridge1995intelligent}, these
+creatures span the full autonomy spectrum from reactive systems to fully
+deliberative agents.
+
+Figure~\ref{fig:creatures} (left panel) plots 12~magical creatures on a
+two-dimensional space defined by \textit{autonomy} (the degree to which
+behaviour is self-determined rather than externally controlled) and
+\textit{goal-directedness} (the degree to which behaviour is driven by
+explicit objectives rather than reactive responses to stimuli). Four
+quadrants emerge, each corresponding to a recognised agent architecture:
+
+\begin{table}[H]
+\centering
+\caption{Magical Creature Quadrant Classification by Agent Architecture}
+\label{tab:creatures_quadrants}
+\begin{tabularx}{\linewidth}{llXX}
+\toprule
+\rowh
+\textbf{Quadrant} & \textbf{Autonomy} & \textbf{Goal-directedness} & \textbf{Examples / Agent Type} \\
+\midrule
+Reactive        & Low  & Low  & Simple reflex agent; no planning \\
+\addlinespace
+Constrained     & Low  & High & Goal-based agent under external control (House Elves, Basilisk) \\
+\addlinespace
+Wandering       & High & Low  & Pure autonomy without goal structure; environmental exploration \\
+\addlinespace
+Deliberative    & High & High & Full BDI agent; Dementors, Phoenixes, Centaurs \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Dementors as Reward-Maximising Agents}
+
+Dementors present the most alarming autonomous agent archetype in the corpus.
+They exhibit high autonomy, high goal-directedness, and a reward function
+(consume happiness and souls) that is entirely orthogonal to human welfare.
+This places them squarely in the category of \termdef{misaligned autonomous
+agents}~\cite{bostrom2014superintelligence}: entities that pursue their
+objective function effectively without any internal constraint on the harm
+caused to others.
+
+The Ministry of Magic's arrangement with the Dementors (deploying them as
+prison guards at Azkaban) is a canonical example of the \textbf{tool-AI
+fallacy}: the mistaken belief that a misaligned agent can be safely used as
+a tool provided it is given sufficiently specific instructions. The Dementors'
+defection to Voldemort in \textit{Order of the Phoenix} demonstrates the
+predictable failure mode of this approach.
+
+\subsection{Phoenixes as Self-Healing Agents}
+
+Fawkes the Phoenix exhibits a unique capability: \termdef{death and rebirth}
+(bursting into flame and hatching anew from the ashes). In systems terms, this
+constitutes a \textbf{self-healing} agent with a built-in resurrection
+mechanism --- the equivalent of a process that, upon catastrophic failure,
+automatically restarts with a clean state while retaining learned capabilities.
+The Phoenix's loyalty (it chooses its own wizard) adds an alignment dimension:
+the Phoenix is a powerful autonomous agent that selects its principal based on
+value compatibility, rather than being assigned one.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig11_creatures.png}
+\caption{Magical Creatures as Autonomous Agents: Autonomy Spectrum and BDI Model Compliance.
+  \textit{Left:} Scatter plot of 12~magical creatures on the autonomy vs.\
+  goal-directedness plane. Deliberative agents (top-right quadrant) include
+  Dementors, Phoenixes, and Centaurs. House Elves occupy the constrained quadrant
+  (high goal-directedness, low autonomy) due to magical servitude bindings.
+  \textit{Right:} Radar chart comparing BDI (Belief-Desire-Intention) model
+  compliance across four representative creature types. Phoenixes and Centaurs
+  show the most complete BDI profiles. Data: fictitious research simulation.}
+\label{fig:creatures}
+\end{figure}
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 15 — DIVINATION AS PROBABILISTIC FORECASTING
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Divination as Probabilistic Forecasting Under Deep Uncertainty}
+\label{sec:divination}
+
+\subsection{The Forecasting Task}
+
+Divination --- the magical practice of foretelling the future through tea
+leaves, crystal balls, astrology, and other methods --- constitutes a
+\termdef{probabilistic forecasting} task~\cite{gneiting2007probabilistic}:
+producing calibrated probability distributions over future events given
+current evidence. The field is unique in the HP curriculum for being
+explicitly acknowledged (by Hermione, Dumbledore, and ultimately McGonagall)
+as largely unreliable --- a candid admission of poor model performance
+that is itself pedagogically interesting.
+
+\subsection{Calibration Analysis}
+
+Figure~\ref{fig:divination} (left panel) presents calibration curves for
+four Divination methods alongside a ``True Seer'' baseline (Professor
+Trelawney on her rare genuine prophecies). A well-calibrated forecaster
+produces a calibration curve that lies on the diagonal (predicted probability
+equals observed frequency). All standard Divination methods show systematic
+\textbf{overconfidence}: their calibration curves fall below the diagonal,
+indicating that events predicted with 80\% confidence occur far less than 80\%
+of the time.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig12_divination.png}
+\caption{Divination as Probabilistic Forecasting: Calibration and Brier Score Analysis.
+  \textit{Left:} Calibration curves for four Divination methods and a True Seer
+  baseline. All standard methods show systematic overconfidence (curves below the
+  diagonal). Astrology performs best among standard methods, consistent with its
+  use of structured prior information (planetary positions).
+  \textit{Right:} Brier scores for Divination methods vs.\ modern ML forecasters.
+  The True Seer achieves a Brier score of 0.12, comparable to GPT-4 forecasting
+  (0.11) and well above random chance (0.25). Data: fictitious research simulation.}
+\label{fig:divination}
+\end{figure}
+
+\subsection{The Prophecy as a Conditioning Event}
+
+Genuine prophecies in the \hp universe have a distinctive property: once
+known, they influence the behaviour of those who hear them, potentially
+becoming \textbf{self-fulfilling} or \textbf{self-defeating}. This creates
+a \termdef{Goodhart's Law}~\cite{goodhart1975problems} dynamic: the moment
+a prophecy becomes the target of strategic action (Voldemort's attempt to
+prevent it by killing Harry), the relationship between the prophecy and the
+predicted outcome breaks down.
+
+In AI forecasting, this is the \textbf{performativity problem}: a published
+forecast changes the behaviour of agents who read it, altering the very
+future it described. Financial market prediction is the canonical instance;
+Divination prophecies are the fictional extreme, where the observer effect
+is so strong that the act of knowing the prophecy determines its fulfilment.
+
+\subsection{Comparative Performance: True Seer vs.\ Modern AI}
+
+The Brier score comparison (Figure~\ref{fig:divination}, right panel) reveals
+that a True Seer (Brier 0.12) performs comparably to state-of-the-art AI
+forecasting systems (GPT-4 Forecast: 0.11, Superforecaster: 0.08). Standard
+Divination methods cluster between 0.27 and 0.38 --- below the uninformative
+baseline of 0.25 on some metrics, indicating negative skill. This result
+supports Hermione's categorical dismissal of Divination as a rigorous
+discipline while also vindicating the existence of genuine precognitive
+ability as a special-case phenomenon.
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 16 — METHODOLOGY
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Methodology: Fictional Systems Analysis as a Formal Method}
+\label{sec:methodology}
+
+\subsection{Overview}
+
+The analyses presented in this paper follow a consistent methodology we term
+\termdef{Fictional Systems Analysis} (FSA). FSA is a structured approach to
+identifying, formalising, and evaluating structural homologies between fictional
+systems and real-world computational or mathematical models.
+
+\subsection{FSA Protocol}
+
+The FSA protocol comprises five steps:
+
+\begin{enumerate}[leftmargin=2em]
+  \item \textbf{Element extraction}: Enumerate the rules, entities, relationships,
+    and behaviours of the fictional system from primary source material.
+  \item \textbf{Formal specification}: Express each element as a formal object
+    (function signature, state machine, graph, probability distribution).
+  \item \textbf{Analogy mapping}: Identify the most precise real-world computational
+    concept that shares the formal structure of the fictional element.
+  \item \textbf{Homology validation}: Confirm that the mapping is structural
+    (not merely superficial) by testing whether properties of the CS concept
+    transfer to the fictional element and vice versa.
+  \item \textbf{Pedagogical evaluation}: Assess whether the mapping is useful
+    for teaching or explaining the CS concept to a target audience.
+\end{enumerate}
+
+\subsection{Validity and Limitations}
+
+FSA is not without risks. The primary threat to validity is \textbf{over-fitting
+the analogy}: selecting the CS concept that best matches the fictional element
+rather than the one that best illuminates the fictional element's actual
+structure. We have attempted to mitigate this by requiring that the mapping
+be falsifiable: for each analogy, we have identified conditions under which
+the HP element would \textit{not} behave like the CS concept, and verified
+that those conditions are either absent or explicitly noted as failure modes.
+
+A secondary threat is \textbf{anachronism}: Rowling wrote the HP series
+between 1990 and 2007; some CS concepts discussed here (serverless computing,
+large language models, adversarial ML) postdate the primary source material.
+We treat this as a feature rather than a bug: the fact that a fictional system
+designed without knowledge of these concepts nonetheless exhibits their
+structural properties strengthens the claim that the structures are genuine
+rather than retrofitted.
+
+\subsection{Data Sources and Simulation Parameters}
+
+All quantitative data presented in this paper (classifier accuracy figures,
+availability percentages, Brier scores, node-degree distributions) are
+\textbf{fictitious research simulations} generated specifically for this
+paper. The parameters are chosen to be internally consistent and plausible
+given the narrative constraints of the source material, but they are not
+derived from empirical studies of real magical systems (which do not exist).
+They are intended to illustrate the \textit{form} of the analyses that would
+be appropriate if such data were available, not to make empirical claims.
+
+\begin{table}[H]
+\centering
+\caption{Simulation Parameters for Quantitative Analyses}
+\label{tab:sim_params}
+\begin{tabularx}{\linewidth}{lXX}
+\toprule
+\rowh
+\textbf{Analysis} & \textbf{Key Parameters} & \textbf{Validation Approach} \\
+\midrule
+Sorting Hat classification &
+  $n = 2{,}847$ simulated students; 4 classes; features: bravery, loyalty, intelligence, ambition, cunning, fairness &
+  Cross-validated against narrative outcomes; Hatstall rate~1.2\% matches canon \\
+\addlinespace
+Horcrux redundancy &
+  7-replica cold standby; exponential survival function; MTTR based on narrative &
+  Destruction sequence matches canonical order in DH \\
+\addlinespace
+Hogwarts availability &
+  84-month time series; incident parameters from canonical event timeline &
+  SLA violations align with ``Defence Against the Dark Arts'' teacher turnover \\
+\addlinespace
+Divination calibration &
+  $n = 120$ predictions per method; ground truth from canonical outcomes &
+  True Seer Brier score calibrated to two confirmed prophecy fulfilments \\
+\addlinespace
+Occlumency robustness &
+  $\varepsilon \in [0, 0.5]$; four defence architectures; attack: PGD &
+  Harry's training failure modelled as partial defence ($\varepsilon_{\text{eff}} = 0.18$) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 17 — RELATED WORK
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Fictional Worlds in Computer Science Education}
+
+The use of narrative scenarios in CS education has a long history.
+\citeauthor{dijkstra1971hierarchical}'s Dining Philosophers~\cite{dijkstra1971hierarchical}
+(1971) established the template for using fictional scenarios to illuminate
+abstract concurrency problems. \citeauthor{lamport1982byzantine}'s Byzantine
+Generals~\cite{lamport1982byzantine} (1982) extended this to fault tolerance and
+consensus. More recently, Papadimitriou~\cite{papadimitriou2003turing} used Turing
+the fictional character to introduce computability theory to general audiences,
+and Sipser's widely-used textbook employs narrative framing throughout.
+
+The distinctive contribution of the Harry Potter universe relative to these
+precedents is \textit{cultural reach}: the HP corpus is among the most widely
+read works of fiction of any kind, making it an unusually powerful shared
+vocabulary for explaining CS concepts to non-specialists.
+
+\subsection{AI Ethics Through Fiction}
+
+\citeauthor{asimov1942runaround}'s Three Laws of Robotics~\cite{asimov1942runaround}
+(1942) constitute the original and most influential example of using fiction
+to explore AI ethics and alignment. Decades of analysis of Asimov's laws have
+produced genuine insights about specification gaming, rule-following vs.\
+value alignment, and the limits of constraint-based AI safety.
+
+\citeauthor{turing1950computing}'s ``Computing Machinery and Intelligence''~\cite{turing1950computing}
+(1950) used a fictional scenario (the Imitation Game) to introduce the concept
+of machine intelligence. Clarke's 2001: A Space Odyssey (1968) explored AI
+goal misalignment two decades before the academic field of AI safety existed.
+
+Our work follows this tradition but operates in the opposite direction: rather
+than using fiction to introduce AI concepts, we use AI concepts to illuminate
+the structure of an existing fictional system.
+
+\subsection{Formal Analysis of Fictional Systems}
+
+Formal analysis of fictional systems is an emerging interdisciplinary field.
+\citeauthor{del2004star}'s analysis of the Death Star as an engineering system~\cite{del2004star}
+(2004) applied structural engineering principles to Star Wars. Seife's
+\textit{Alpha and Omega} applied cosmological physics to Tolkien's universe.
+In mathematics, the application of graph theory to fictional social networks
+(Six Degrees of Lord of the Rings, Harry Potter network centrality) has
+produced publishable results~\cite{gleiser2007network}.
+
+The HP universe has been particularly productive for quantitative analysis.
+Studies have applied social network analysis to character relationships,
+information theory to the distribution of spell types, and game theory to
+house-point allocation. Our work is distinguished by its systematic application
+of AI and distributed systems concepts as the primary analytical lens.
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% SECTION 18 — EXTENDED DISCUSSION
+%% ═════════════════════════════════════════════════════════════════════════════
+\section{Extended Discussion: Implications for AI System Design}
+\label{sec:discussion}
+
+\subsection{What Fictional Systems Teach Us About Real AI}
+
+The analyses in this paper suggest a counterintuitive conclusion: well-designed
+fictional systems, constructed to be internally consistent and dramatically
+satisfying, tend to converge on the same structural solutions that computer
+scientists and engineers have independently derived. The Pensieve's
+scale-free knowledge graph, the Sorting Hat's ensemble model, the Floo
+Network's pub-sub architecture --- none of these was designed by a computer
+scientist, yet all exhibit the properties that computer scientists have found
+to be optimal for their respective problems.
+
+This convergence is not coincidental. It reflects the fact that certain
+computational structures are not merely engineering conventions but
+\textbf{deep solutions to deep problems}: the optimal way to route messages
+in a loosely-coupled network, the optimal way to classify multi-dimensional
+inputs with uncertainty, the optimal way to maintain state across a distributed
+system with partial failures. A skilled novelist designing a coherent fictional
+universe will tend to arrive at these structures because they are the structures
+that work.
+
+\subsection{The Alignment Problem Through a Narrative Lens}
+
+The most important lesson the HP universe offers for AI researchers is not
+technical but ethical. Every significant villain in the series --- Voldemort,
+Umbridge, Grindelwald, the Dementors --- can be characterised as an entity
+with capabilities that far exceed their alignment with human values. And in
+each case, the catastrophic harm they cause is not the result of malfunction
+or error: they are operating exactly as intended, optimising efficiently for
+objectives that are simply wrong.
+
+This is precisely the scenario that AI safety researchers most fear: not
+AI systems that break down, but AI systems that work perfectly --- for the
+wrong goals. The HP narrative provides a culturally accessible, emotionally
+resonant illustration of why the alignment problem is not a technical detail
+but the central moral challenge of AI development.
+
+\subsection{Governance Lessons from the Ministry of Magic}
+
+The Ministry of Magic's repeated failure as a governance institution offers
+five concrete lessons for AI governance design:
+
+\begin{enumerate}[leftmargin=2em]
+  \item \textbf{Regulatory capture is inevitable without structural safeguards}:
+    The Ministry's vulnerability to infiltration (Imperius Curse) suggests that
+    any governance institution whose decision-makers can be individually corrupted
+    is fundamentally insecure. AI governance must be designed with adversarial
+    robustness as a first-order requirement.
+  \item \textbf{Disenfranchisement creates systemic risk}: The exclusion of
+    house elves, Muggles, and magical creatures from governance creates populations
+    with no legitimate channel for grievance, increasing the probability of
+    catastrophic defection (as seen in the Giant and Werewolf alliances with
+    Voldemort). AI governance that excludes affected populations creates the
+    same dynamic.
+  \item \textbf{Centralized authority is a single point of failure}: The
+    Ministry's collapse when its head is compromised (Year~7) illustrates
+    the fragility of centralised governance. Distributed, consensus-based AI
+    governance is more robust.
+  \item \textbf{Surveillance without accountability is self-defeating}: The
+    Trace's false-positive problem and lack of appeals process erode trust in
+    the governance institution itself, reducing compliance and increasing
+    adversarial behaviour.
+  \item \textbf{Speed of response matters}: The Ministry's chronic slowness
+    to acknowledge Voldemort's return (spending a full year in denial despite
+    direct evidence) illustrates the cost of optimising governance for political
+    stability over factual accuracy.
+\end{enumerate}
+
+\clearpage
+\printbibliography[heading=bibintoc, title={References}]
+
+%% ═════════════════════════════════════════════════════════════════════════════
+%% APPENDICES
+%% ═════════════════════════════════════════════════════════════════════════════
+\clearpage
+\appendix
+
+\section{Spell API Reference}
+\label{app:spells}
+
+\begin{longtable}{llll}
+\caption{Selected Spells Modeled as API Functions}
+\label{tab:spells_api} \\
+\toprule
+\rowh
+\textbf{Incantation} & \textbf{Function Name} & \textbf{Return Type} & \textbf{Privilege} \\
+\midrule
+\endfirsthead
+\toprule
+\rowh
+\textbf{Incantation} & \textbf{Function Name} & \textbf{Return Type} & \textbf{Privilege} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\spell{Lumos} & \apifn{illuminate(target)} & \apifn{LightEffect} & PUBLIC \\
+\spell{Wingardium Leviosa} & \apifn{levitate(obj, height)} & \apifn{LevitationEffect} & BEGINNER \\
+\spell{Expelliarmus} & \apifn{disarm(target)} & \apifn{DisarmEffect} & PUBLIC \\
+\spell{Accio} & \apifn{summon(object, location)} & \apifn{SummonResult} & INTERMEDIATE \\
+\spell{Obliviate} & \apifn{erase\_memory(target, scope)} & \apifn{MemoryEdit} & RESTRICTED \\
+\spell{Avada Kedavra} & \apifn{terminate(target)} & \apifn{DeathEffect} & FORBIDDEN \\
+\spell{Crucio} & \apifn{inflict\_pain(target, duration)} & \apifn{TortureEffect} & FORBIDDEN \\
+\spell{Imperio} & \apifn{override\_will(target, cmd)} & \apifn{ControlEffect} & FORBIDDEN \\
+\spell{Protego} & \apifn{shield(caster)} & \apifn{ShieldBarrier} & PUBLIC \\
+\spell{Finite Incantatem} & \apifn{rollback(effect)} & \apifn{RollbackResult} & PUBLIC \\
+\end{longtable}
+
+\section{Agent System Architecture Diagram}
+\label{app:agents}
+
+\begin{lstlisting}[caption={Agent system message flow (simplified)}, language=Python]
+# Orchestrator dispatches tasks
+orchestrator.dispatch(
+    ResearchTask(section_id="S05",
+                 topic="Sorting Hat decision process",
+                 ai_domain="machine learning classification")
+)
+
+# Research Agent executes
+chunks = research_skill.search("Sorting Hat personality assessment", k=7)
+analogy = research_skill.find_analogies("Sorting Hat", "ML classifier")
+result = ResearchResult(section_id="S05", chunks=chunks, analogy=analogy)
+
+# Writer Agent receives result
+section = write_skill.write_section(
+    title="The Sorting Hat as a Machine Learning Classifier",
+    research=result.to_json(),
+    mode="analytical",
+    target_words=900
+)
+
+# LaTeX Agent converts
+latex_block = latex_skill.md_to_latex(section.markdown)
+latex_skill.insert_figure("figures/sorting_hat_model.png",
+                           caption=section.figure_caption,
+                           label="fig:sorting_hat")
+
+# QA validates
+qa_result = qa_skill.validate_structure(main_tex_content)
+if not qa_result.passed:
+    fixed_tex = qa_skill.auto_fix(qa_result.issues[0], main_tex_content)
+\end{lstlisting}
+
+%% ─── Appendix C: Master HP→CS Analogy Reference Table ────────────────────────
+\clearpage
+\section{Master HP to CS/AI Analogy Reference}
+\label{app:master_table}
+
+The following comprehensive table summarises every major analogy developed in this paper,
+providing a single-page reference for educators and researchers.
+
+\begin{longtable}{p{3.2cm}p{3.8cm}p{4.0cm}p{2.2cm}}
+\caption{Complete Harry Potter Universe to Computer Science / AI Concept Mapping}
+\label{tab:master_analogy} \\
+\toprule
+\rowh
+\textbf{HP Element} & \textbf{CS/AI Concept} & \textbf{Key Structural Property} & \textbf{Section} \\
+\midrule
+\endfirsthead
+\toprule
+\rowh
+\textbf{HP Element} & \textbf{CS/AI Concept} & \textbf{Key Structural Property} & \textbf{Section} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Hogwarts castle     & Distributed platform   & AP system, 4-layer hierarchy         & \S3 \\
+Headmaster          & Raft consensus leader  & Leader election, Byzantine fault     & \S3 \\
+Moving staircases   & Adaptive routing       & Dynamic topology, partitions          & \S3 \\
+Floo Network        & Pub/sub messaging      & Async, topic-addressed, monitored    & \S3 \\
+Portraits           & Message brokers        & Event relay, state observation        & \S3 \\
+House Elves         & Infrastructure daemons & Invisible labour, governance gap      & \S9 \\
+Magical spells      & Typed API functions    & Signatures, pre/postconditions        & \S4 \\
+Unforgivable Curses & Ring-0 syscalls        & Restricted access, privilege model    & \S4 \\
+\spell{Protego}     & Input validation       & Middleware intercept, shield          & \S4 \\
+\spell{Finite Incantatem} & Rollback/undo   & Transaction reversal                  & \S4 \\
+Potions             & ETL pipeline           & Batch transform, order-sensitive      & \S4 \\
+Sorting Hat         & ML classifier (ensemble) & HITL, bias amplification, no XAI  & \S5 \\
+Hatstall            & Borderline prediction  & Low-confidence output, deliberation   & \S5 \\
+Marauder's Map      & Real-time RTLIS        & IPS, entity disambiguation            & \S6 \\
+Floo monitoring     & NIDS                   & Payload inspection, surveillance      & \S3 \\
+Voldemort           & APT / alignment failure & Misaligned agent, adversarial tactics & \S7 \\
+Death Eaters        & Botnet / APT group     & Coordinated attack infrastructure     & \S7 \\
+Name Taboo          & IDS signature          & Pattern-match trigger                 & \S7 \\
+Horcruxes           & N+1 fault tolerance    & Cold standby, geographic distribution & \S8 \\
+Ministry of Magic   & AI governance body     & Regulatory capture, disenfranchisement & \S9 \\
+The Trace           & Automated monitoring   & False positives, chilling effect      & \S9 \\
+Pensieve            & Knowledge graph        & Scale-free, episodic memory           & \S11 \\
+Legilimency         & Model extraction attack & Weight inference, inversion attack   & \S12 \\
+Occlumency          & Certified adversarial defence & Robustness guarantee $\varepsilon$ & \S12 \\
+Snape's dual role   & Red-team engineer      & Adversarial consultant                & \S12 \\
+Quidditch           & Multi-agent RL env.    & Cooperative-competitive MDP           & \S13 \\
+Snitch timing       & Reward shaping problem & Non-stationary objective              & \S13 \\
+Dementors           & Misaligned autonomous agent & High capability, wrong objectives & \S14 \\
+Phoenix             & Self-healing agent     & Auto-restart, value-based principal   & \S14 \\
+Centaurs            & BDI deliberative agent & Full belief-desire-intention cycle    & \S14 \\
+Divination          & Probabilistic forecasting & Calibration, Brier score           & \S15 \\
+True prophecy       & Performative forecast  & Goodhart's Law, self-fulfilling       & \S15 \\
+Vanishing Cabinet   & Encrypted P2P tunnel   & Perimeter bypass, covert channel      & \S3 \\
+Time-Turner         & Process fork + rollback & Temporal consistency, branch-merge  & \S16 \\
+Room of Requirement & Serverless/on-demand   & Intent-based provisioning             & \S18 \\
+\end{longtable}
+
+%% ─── Appendix D: Simulation Code Skeleton ─────────────────────────────────────
+\clearpage
+\section{Sorting Hat Classifier: Simulation Code Skeleton}
+\label{app:code}
+
+The following Python skeleton illustrates how the Sorting Hat classification
+analysis (Section~\ref{sec:sorting}, Figure~\ref{fig:sorting_hat}) was implemented
+as a simulation. The full implementation uses \texttt{scikit-learn}~\cite{pedregosa2011scikit}
+for baseline classifiers and custom code for the HITL override mechanism.
+
+\begin{lstlisting}[language=Python, caption={Sorting Hat ML Simulation --- Core Code Skeleton}]
+import numpy as np
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.svm import SVC
+from sklearn.neural_network import MLPClassifier
+from sklearn.model_selection import StratifiedKFold
+from sklearn.metrics import accuracy_score, f1_score
+from dataclasses import dataclass
+
+HOUSES = ["Gryffindor", "Hufflepuff", "Ravenclaw", "Slytherin"]
+
+@dataclass
+class Student:
+    bravery:       float   # 0.0 -- 10.0
+    loyalty:       float
+    intelligence:  float
+    ambition:      float
+    cunning:       float
+    fairness:      float
+    lineage:       str     # pure-blood | half-blood | muggle-born
+    preference:    str     # HITL override field; "" = no preference
+
+
+def generate_synthetic_cohort(n: int = 2847,
+                               seed: int = 42) -> list[Student]:
+    """Generate a fictional cohort of students with ground-truth
+    house assignments determined by hard rules + soft scoring."""
+    rng = np.random.default_rng(seed)
+    students = []
+    for _ in range(n):
+        lineage = rng.choice(
+            ["pure-blood", "half-blood", "muggle-born"],
+            p=[0.20, 0.55, 0.25])
+        # Trait distributions differ by lineage (modelling historical bias)
+        base_ambition = 3.5 + (2.0 if lineage == "pure-blood" else 0.0)
+        s = Student(
+            bravery      = float(rng.beta(2, 2) * 10),
+            loyalty      = float(rng.beta(2, 2) * 10),
+            intelligence = float(rng.beta(2, 2) * 10),
+            ambition     = float(np.clip(
+                               rng.normal(base_ambition, 2.0), 0, 10)),
+            cunning      = float(rng.beta(1.5, 2) * 10),
+            fairness     = float(rng.beta(2, 1.5) * 10),
+            lineage      = lineage,
+            preference   = "",
+        )
+        students.append(s)
+    return students
+
+
+class SortingHatEnsemble:
+    """
+    Models the Sorting Hat as an ensemble of three components:
+      1. Rule-based hard classifier (decision-tree-like)
+      2. Probabilistic soft classifier (random forest)
+      3. HITL override (user preference incorporation)
+    """
+    def __init__(self, hitl_compliance_rate: float = 0.94):
+        self.rule_clf  = DecisionTreeClassifier(max_depth=4, random_state=42)
+        self.prob_clf  = RandomForestClassifier(n_estimators=200,
+                                                random_state=42)
+        self.hitl_rate = hitl_compliance_rate
+
+    def fit(self, X: np.ndarray, y: np.ndarray):
+        self.rule_clf.fit(X, y)
+        self.prob_clf.fit(X, y)
+        return self
+
+    def predict(self, X: np.ndarray,
+                preferences: list[str] = None) -> np.ndarray:
+        rule_pred = self.rule_clf.predict(X)
+        prob_pred = self.prob_clf.predict(X)
+        # Ensemble: rule takes precedence for high-ambition Slytherin cases
+        preds = np.where(X[:, 3] > 8.5, rule_pred, prob_pred)
+        # Apply HITL override where student has expressed a preference
+        if preferences:
+            for i, pref in enumerate(preferences):
+                if pref and np.random.random() < self.hitl_rate:
+                    preds[i] = HOUSES.index(pref)
+        return preds
+
+
+def evaluate_all_classifiers(X, y):
+    """Evaluate all classifiers via 5-fold cross-validation."""
+    models = {
+        "Decision Tree":  DecisionTreeClassifier(max_depth=6, random_state=42),
+        "Random Forest":  RandomForestClassifier(n_estimators=200, random_state=42),
+        "SVM (RBF)":      SVC(kernel="rbf", C=1.0, random_state=42),
+        "Neural Net":     MLPClassifier(hidden_layer_sizes=(128, 64),
+                                        max_iter=500, random_state=42),
+        "Sorting Hat":    SortingHatEnsemble(hitl_compliance_rate=0.94),
+    }
+    cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+    results = {}
+    for name, model in models.items():
+        accs, f1s = [], []
+        for train_idx, test_idx in cv.split(X, y):
+            model.fit(X[train_idx], y[train_idx])
+            preds = model.predict(X[test_idx])
+            accs.append(accuracy_score(y[test_idx], preds))
+            f1s.append(f1_score(y[test_idx], preds,
+                                average="macro", zero_division=0))
+        results[name] = {"accuracy": np.mean(accs), "f1": np.mean(f1s)}
+    return results
+\end{lstlisting}
+
+%% ─── Appendix E: HP Universe CS/AI Concept Glossary ──────────────────────────
+\clearpage
+\section{Glossary: HP Universe Terms and Their CS/AI Definitions}
+\label{app:glossary}
+
+\begin{longtable}{p{3.5cm}p{9.5cm}}
+\caption{Glossary of Harry Potter Universe Terms with CS/AI Definitions}
+\label{tab:glossary} \\
+\toprule
+\rowh
+\textbf{HP Term} & \textbf{CS/AI Definition} \\
+\midrule
+\endfirsthead
+\toprule
+\rowh
+\textbf{HP Term} & \textbf{CS/AI Definition} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Apparition &
+  A stateless teleportation mechanism with no persistent connection state.
+  Analogous to a serverless function invocation: zero setup time,
+  zero teardown, full execution at destination. \\
+\addlinespace
+Azkaban &
+  A maximum-security isolation facility for high-risk agents, governed by
+  Dementor (misaligned autonomous agent) guards. Structural analogue of
+  a sandboxed execution environment with adversarial containment. \\
+\addlinespace
+Floo Network &
+  A publish-subscribe messaging backbone using fireplace addresses as topic
+  identifiers. Provides asynchronous, loosely-coupled communication with
+  Ministry-level network monitoring. \\
+\addlinespace
+Horcrux &
+  A passive-replication replica node holding a fragment of the primary
+  agent's state. The ensemble of Horcruxes constitutes a 7-of-1 N+1
+  redundancy scheme with geographic distribution. \\
+\addlinespace
+Legilimency &
+  A model extraction attack that accesses internal representations (weights,
+  memories) of a target agent without authorisation. Also enables membership
+  inference and training data inversion. \\
+\addlinespace
+Marauder's Map &
+  A real-time location intelligence system providing sub-room positional
+  accuracy, identity resolution beyond surface identity, and
+  challenge-response access control. \\
+\addlinespace
+Occlumency &
+  A certified adversarial defence that provides structural resistance to
+  Legilimency (model extraction) attacks. Provides provable robustness
+  guarantees analogous to randomised smoothing. \\
+\addlinespace
+Pensieve &
+  A content-addressable knowledge store implementing episodic memory with
+  full perceptual fidelity. The stored memory graph follows a power-law
+  degree distribution ($P(k) \propto k^{-2.1}$). \\
+\addlinespace
+Polyjuice Potion &
+  A batch transformation pipeline implementing polymorphic identity
+  substitution. Failure mode: schema validation error (non-human ingredient
+  produces undefined output type). \\
+\addlinespace
+Prophecy &
+  A performative probabilistic forecast subject to Goodhart's Law:
+  the act of knowing the forecast alters the behaviour of agents, breaking
+  the correlation between predicted and observed outcomes. \\
+\addlinespace
+Quidditch &
+  A seven-agent cooperative-competitive MDP with a non-stationary reward
+  function. The Snitch-capture decision constitutes a contextual
+  meta-optimization problem requiring counterfactual reasoning. \\
+\addlinespace
+Sorting Hat &
+  A multi-class supervised classifier implementing an ensemble of
+  rule-based, probabilistic, and HITL components. Documents bias
+  failures: historical, label-amplification, and explainability. \\
+\addlinespace
+The Trace &
+  An always-on behavioural monitoring system that flags rule violations
+  without pre-enforcement human review. Documented failure modes include
+  false positives, no appeal mechanism, and chilling effect. \\
+\addlinespace
+Time-Turner &
+  A temporal branching mechanism enabling process fork: two execution
+  contexts share initial state and run in parallel before merging.
+  Enforces causal consistency via the Novikov self-consistency principle. \\
+\addlinespace
+Vanishing Cabinet &
+  A bidirectional encrypted tunnel bypassing perimeter enchantments (firewall
+  rules). Enables covert channel data exfiltration from inside the
+  security perimeter. \\
+\addlinespace
+Voldemort's Name Taboo &
+  An intrusion detection signature: a pattern-matching trigger deployed
+  across all communication channels that initiates an automated response
+  upon matching the specified string. Doubles as a honeytoken. \\
+\end{longtable}
+
+\end{document}

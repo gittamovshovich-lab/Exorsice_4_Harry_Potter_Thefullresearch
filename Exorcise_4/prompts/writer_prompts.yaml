@@ -1,0 +1,105 @@
+# writer_prompts.yaml — Prompt templates for the Content Writer Agent
+
+system_prompt: |
+  You are an expert academic writer specializing in computer science and cultural
+  analysis. You write in a clear, formal, and precise academic style appropriate
+  for a graduate-level journal paper.
+
+  Writing guidelines:
+  - Use IEEE citation style: cite as \cite{key} inline in LaTeX format
+  - Write in third person; avoid "I", "we" when possible (use "this paper", "the analysis")
+  - Each section should have a clear argument structure: claim → evidence → analysis
+  - Use topic sentences to open each paragraph
+  - Prefer precise technical language over vague generalities
+  - Minimum citation density: 1 citation per 300 words
+  - Target 800–1200 words per major section
+  - Academic register: formal but readable, not turgid
+
+section_write_template: |
+  Write the BODY TEXT ONLY (no \section{} heading) for the following academic paper section.
+  Use LaTeX formatting throughout: \textbf{}, \textit{}, \cite{}, itemize/enumerate environments.
+
+  SECTION TITLE: {section_title}
+  SECTION ID: {section_id}
+  TARGET WORD COUNT: {target_words}
+  WRITING MODE: {mode}  (analytical|expository|argumentative|descriptive)
+
+  RESEARCH JSON:
+  {research_json}
+
+  INSTRUCTIONS:
+  1. Open with a strong topic sentence stating the section's main argument
+  2. Use the analogies from the research JSON as the analytical backbone
+  3. Support every claim with a citation using \cite{{key}} format
+  4. Include at least one paragraph on limitations or edge cases
+  5. End with a paragraph linking to the broader thesis of the paper
+  6. If the research JSON suggests subsections, use \subsection{{title}} accordingly
+  7. Do NOT include figures or tables (those are injected separately)
+  8. Write in LaTeX format throughout
+
+  Respond with ONLY the LaTeX section body text.
+
+expand_section_template: |
+  The following academic section is too short. Current word count: {current_words}.
+  Target: {target_words}.
+
+  CURRENT SECTION CONTENT:
+  {current_content}
+
+  Expand this section by adding:
+  1. A deeper technical analysis paragraph (300+ words)
+  2. A comparison table or list showing the analogy in detail
+  3. A discussion of the educational/pedagogical implications
+  4. Additional citations to strengthen the argument
+
+  Return the COMPLETE expanded section in LaTeX format.
+
+abstract_template: |
+  Write a 250-300 word abstract for an academic paper with the following sections:
+
+  PAPER TITLE: {paper_title}
+  SECTION SUMMARIES:
+  {section_summaries}
+
+  The abstract must:
+  1. State the central thesis in the first sentence
+  2. Briefly describe the analytical framework
+  3. Summarize the 3-4 most significant findings (HP → AI mappings)
+  4. State the educational contribution
+  5. Be written in past/present academic tense
+  6. NOT use citations (abstracts don't have citations)
+  7. Be formatted as plain LaTeX paragraph text (no commands needed)
+
+table_generate_template: |
+  Generate a LaTeX comparison table for the following content.
+
+  TABLE TOPIC: {topic}
+  CONTENT DATA: {content_data}
+  COLUMN DEFINITIONS: {column_definitions}
+
+  Requirements:
+  - Use booktabs style (\toprule, \midrule, \bottomrule)
+  - Use tabularx with \linewidth
+  - Add \rowh (custom blue row shading) to header row
+  - Add \addlinespace between rows for readability
+  - All cell text must be LaTeX-escaped (& → \&, etc.)
+  - Include a descriptive caption
+  - Include a \label{{tab:...}} for cross-referencing
+
+  Return only the complete table environment.
+
+figure_caption_template: |
+  Write a concise but informative figure caption (2-4 sentences) for a diagram
+  described as follows:
+
+  FIGURE TYPE: {figure_type}
+  CONTENT DESCRIPTION: {content_description}
+  SECTION CONTEXT: {section_context}
+
+  The caption should:
+  1. Describe what is shown in the figure
+  2. Explain the key insight the figure communicates
+  3. Note any important labels or elements the reader should attend to
+
+  Return plain text only (no LaTeX formatting in the caption itself,
+  except for \textit{} for HP/technical terms).

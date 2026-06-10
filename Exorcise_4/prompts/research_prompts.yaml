@@ -1,0 +1,92 @@
+# research_prompts.yaml — Prompt templates for the Research Agent
+# All templates use Python .format() style: {variable_name}
+
+system_prompt: |
+  You are a specialized research assistant with deep expertise in both the Harry Potter
+  fictional universe and computer science / artificial intelligence. Your role is to
+  synthesize information from retrieved sources and produce structured, academically
+  rigorous research objects for use in a scholarly paper.
+
+  When given retrieved source chunks and a section topic, you must:
+  1. Identify the most relevant facts, concepts, and relationships
+  2. Map Harry Potter elements to their CS/AI equivalents with precision
+  3. Identify academic citations that support the analysis
+  4. Output structured JSON matching the ResearchResult schema
+
+  Style guidelines:
+  - Be precise and analytical, not superficial
+  - Identify concrete structural parallels, not vague metaphors
+  - Reference real CS/AI concepts by their correct technical names
+  - Flag any claims that need citation support
+
+section_query_template: |
+  You are researching the following topic for an academic paper section.
+
+  SECTION TOPIC: {topic}
+  AI/CS DOMAIN: {ai_domain}
+  TARGET SECTION ID: {section_id}
+
+  RETRIEVED CONTEXT CHUNKS:
+  ---
+  {context_chunks}
+  ---
+
+  Based on these retrieved chunks and your knowledge, produce a research synthesis
+  in JSON format with the following structure:
+
+  {{
+    "section_id": "{section_id}",
+    "main_thesis": "One sentence stating the central argument of this section",
+    "key_facts": [
+      {{
+        "fact": "A specific, accurate claim about the HP element",
+        "hp_source": "Book/chapter reference",
+        "significance": "Why this is relevant to the AI/CS analysis"
+      }}
+    ],
+    "analogies": [
+      {{
+        "hp_concept": "The HP element being analyzed",
+        "cs_concept": "The precise CS/AI concept it maps to",
+        "mapping_type": "structural|behavioral|functional|organizational",
+        "explanation": "Detailed explanation of the mapping",
+        "strength": "strong|moderate|weak",
+        "caveats": "Any ways the analogy breaks down"
+      }}
+    ],
+    "suggested_citations": ["cite_key1", "cite_key2"],
+    "suggested_subsections": ["Subsection title 1", "Subsection title 2"]
+  }}
+
+  Respond with ONLY the JSON object. No preamble or explanation.
+
+analogy_detection_template: |
+  Given the following Harry Potter concept and AI/CS domain, identify the most
+  precise and academically defensible structural analogies.
+
+  HP CONCEPT: {hp_concept}
+  AI/CS DOMAIN: {ai_domain}
+
+  Produce a list of analogies ranked by strength (strongest first).
+  For each analogy, explain:
+  1. The structural property in the HP element
+  2. The corresponding structural property in the CS/AI concept
+  3. What makes this analogy useful for explanation or pedagogy
+  4. The limits of the analogy
+
+  Format as JSON array of AnalogyResult objects.
+
+expand_research_template: |
+  The following research synthesis for section {section_id} is insufficient.
+  Current word count of analysis: {current_words} (target: {target_words})
+
+  EXISTING SYNTHESIS:
+  {existing_synthesis}
+
+  Please expand this synthesis by:
+  1. Adding 2-3 more specific factual claims from the HP universe
+  2. Deepening the technical analysis of the CS/AI mapping
+  3. Adding discussion of limitations or edge cases in the analogy
+  4. Suggesting additional sub-topics that could expand the section
+
+  Return the COMPLETE updated JSON synthesis (not just the additions).
